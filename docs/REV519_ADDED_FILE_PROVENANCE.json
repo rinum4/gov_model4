@@ -1,0 +1,352 @@
+{
+  "data/rev519/03_MATCHED_POLICY_LEVELS.csv": {
+    "source": "SDR_REV516_INPUT/03_MATCHED_POLICY_LEVELS.csv",
+    "sha256": "94e19076c465cba9d8ef8fa4a9df791c261a308dffab6ba18784e7e381adc635"
+  },
+  "data/rev519/04_RESULTS_BY_BLOCK.csv": {
+    "source": "SDR_REV516_INPUT/04_RESULTS_BY_BLOCK.csv",
+    "sha256": "c95588587b22d162ff973f85ad20b816d3de38a3db551e8a159057caa0a11884"
+  },
+  "data/rev519/temporal_episodes.csv": {
+    "source": "SDR_REV516_INPUT/temporal_episodes.csv",
+    "sha256": "1f91b7c30867f8f3434762e34e806b79285b75c62e57f92925481b70816022ad"
+  },
+  "data/rev519/architecture/02_REGIME_BASELINE_LEVELS.csv": {
+    "source": "research_exports/sdr_v9_v91_cross_regime_architecture_audit/02_REGIME_BASELINE_LEVELS.csv",
+    "sha256": "533392b8e43ff92a3f95e0efd23790dd275cee818e5e083fc259ecfffd9210a7"
+  },
+  "data/rev519/architecture/03_MATCHED_POLICY_LEVELS.csv": {
+    "source": "research_exports/sdr_v9_v91_cross_regime_architecture_audit/03_MATCHED_POLICY_LEVELS.csv",
+    "sha256": "94e19076c465cba9d8ef8fa4a9df791c261a308dffab6ba18784e7e381adc635"
+  },
+  "data/rev519/architecture/08_SCENARIO_ROBUSTNESS.csv": {
+    "source": "research_exports/sdr_v9_v91_cross_regime_architecture_audit/08_SCENARIO_ROBUSTNESS.csv",
+    "sha256": "927e68717335245119bbdd9ec45e5b6cf4110939226d4a3212634d86afe91043"
+  },
+  "data/rev519/architecture/data/TOP10_AND_MAXIMIN.csv": {
+    "source": "research_exports/sdr_v9_v91_cross_regime_architecture_audit/data/TOP10_AND_MAXIMIN.csv",
+    "sha256": "b0cbaa18ea0aa916096512acfb042e18828322825e59072d740aef9e0ed715ed"
+  },
+  "data/rev519/architecture/06_MECHANISM_CONTRASTS.csv": {
+    "source": "research_exports/sdr_v9_v91_cross_regime_architecture_audit/06_MECHANISM_CONTRASTS.csv",
+    "sha256": "6400843e26eb14ab3490a0608f7bc5af0f5a6e2239816fd74dc66ecde18f088a"
+  },
+  "data/rev519/architecture/source/saved_component_nodes.csv.gz": {
+    "source": "research_exports/sdr_v9_v91_cross_regime_architecture_audit/source/saved_component_nodes.csv.gz",
+    "sha256": "be95c079a628ab524422716a3e4c8ef9bf3ad6e38521789670818d3b166eb612"
+  },
+  "data/rev519/05_POLICY_RESULTS.csv": {
+    "source": "research_exports/sdr_v9_v91_social_priority_reanalysis/05_POLICY_RESULTS.csv",
+    "sha256": "8a54502531be49851f2c86bbe312b7623f1b4c7bad7aa5f639c09caefffe0e1e"
+  },
+  "figures/rev519/main/Fig01_baseline_causal_loops_EN.dot": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig01_baseline_causal_loops_EN.dot",
+    "sha256": "713911d94cd3b8d8141a4d2948e72e1c2b32c968bc3f5d218a11ae5b378f8577"
+  },
+  "figures/rev519/main/Fig01_baseline_causal_loops_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig01_baseline_causal_loops_EN.png",
+    "sha256": "4454271005a1039d317dd15c4b76335059bae94905f59d3e6cf4580d2dfcbe62"
+  },
+  "figures/rev519/main/Fig01_baseline_causal_loops_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig01_baseline_causal_loops_EN.svg",
+    "sha256": "6c1c2a9ce7271d31869b4e9f89930f063c950713b4f050e99f23c7016ea2c70a"
+  },
+  "figures/rev519/main/Fig02_matched_population_indices_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig02_matched_population_indices_EN.png",
+    "sha256": "95fc199d7fd4943e44448135ed82ab57914166d93a64c8a8e8a920acf110cb4d"
+  },
+  "figures/rev519/main/Fig02_matched_population_indices_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig02_matched_population_indices_EN.svg",
+    "sha256": "53ee276b6a01d36edfd68a98c967f89c29f46b1c355767ae3742fca28832d083"
+  },
+  "figures/rev519/main/Fig03_distributional_outcomes_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig03_distributional_outcomes_EN.png",
+    "sha256": "4866b408fcfb60efce0e05cd991b74c203cac3ddf8c78576d27431865e670219"
+  },
+  "figures/rev519/main/Fig03_distributional_outcomes_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig03_distributional_outcomes_EN.svg",
+    "sha256": "01b2ee3bd214d9d0cd0a5f38e8edef612c5fbb45435b0981b44fd00f694856bd"
+  },
+  "figures/rev519/main/Fig04_saved_trajectories_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig04_saved_trajectories_EN.png",
+    "sha256": "44f35012432444ac96a962b7e8449c8918190744f56cbb1de5c5e91e158e778d"
+  },
+  "figures/rev519/main/Fig04_saved_trajectories_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig04_saved_trajectories_EN.svg",
+    "sha256": "9f116ee9ecd556d5f0c332367a8317d0309eb992b858accdd42895fef4021f94"
+  },
+  "figures/rev519/main/Fig05_investment_gains_over_time_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig05_investment_gains_over_time_EN.png",
+    "sha256": "daba0d45497a005b35469c7eea43b71ec3b0c3583e57ab00e764b5bd61eb88b4"
+  },
+  "figures/rev519/main/Fig05_investment_gains_over_time_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig05_investment_gains_over_time_EN.svg",
+    "sha256": "1da758030355268be0239ee2a092a1583ad69d0ec73a8712b004f626ed1ce077"
+  },
+  "figures/rev519/main/Fig06_test_a_episode_timeline_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig06_test_a_episode_timeline_EN.png",
+    "sha256": "2f1b870ab5e9cf3c56e5ffdda981e0a7f23757c4be2396479ee040e936a998d4"
+  },
+  "figures/rev519/main/Fig06_test_a_episode_timeline_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig06_test_a_episode_timeline_EN.svg",
+    "sha256": "2f50fdd8d8339c4a04f95c823d2639991788dff34650f5c925b7a7a8f918f51f"
+  },
+  "figures/rev519/supplement/png/S01_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S01_EN.png",
+    "sha256": "0da717cc4d2a9c3069108d4be1b6d0db06970ae3613a87bc77cfa9c10db22ec4"
+  },
+  "figures/rev519/supplement/png/S02_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S02_EN.png",
+    "sha256": "c5a50f1d13eb38510c451bd1fd9a6f6f1996b9a4bd5756e4bd1d761f97dc9709"
+  },
+  "figures/rev519/supplement/png/S03_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S03_EN.png",
+    "sha256": "3743dbaeeb03170a4220f1dd0717246f86a0fa4759f26692d34bef80125ebf7f"
+  },
+  "figures/rev519/supplement/png/S04_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S04_EN.png",
+    "sha256": "4c9351aea5b539c2d578c691c79849580669f5d4c5a47d0409f20b131b7d9f8a"
+  },
+  "figures/rev519/supplement/png/S05_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S05_EN.png",
+    "sha256": "68d93d1df119803818dadd026e87e4d96eec177a40b9023ee0aeece79a1b1646"
+  },
+  "figures/rev519/supplement/png/S06_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S06_EN.png",
+    "sha256": "58417082ef9db9f3a3e9eacd4fceac5ef0b3f9f18f0384631c5a4fd92ac0bfb2"
+  },
+  "figures/rev519/supplement/png/S07_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S07_EN.png",
+    "sha256": "118fc51733038b278820982e628dc55c563e05ce77612a7688b497f62cb3d1eb"
+  },
+  "figures/rev519/supplement/png/S08_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S08_EN.png",
+    "sha256": "fcf0f46153acf93287106427dbc6fde6d7f1a64c0b3f3ed73e01eea9bb375ba1"
+  },
+  "figures/rev519/supplement/png/S09_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S09_EN.png",
+    "sha256": "72419365b88eeaf1f7b096555cbb5161dda4c86b104df12c02cd9a0022b20e5d"
+  },
+  "figures/rev519/supplement/png/S10_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S10_EN.png",
+    "sha256": "85243961095c66fa1ac3e302d10c385d781659781794987246c09735fb7dbb8a"
+  },
+  "figures/rev519/supplement/png/S11_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S11_EN.png",
+    "sha256": "42cb1a9f3a7f4997678858573c87f7420d5cc1e719354fee4aac995819d12978"
+  },
+  "figures/rev519/supplement/png/S12_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S12_EN.png",
+    "sha256": "a81c90cb03caecf5672ae3ee418e61cf00f93a92cf98ec325461791cf7274240"
+  },
+  "figures/rev519/supplement/png/S13_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S13_EN.png",
+    "sha256": "e0000c04ea2a296da9ad8623ea9f2f7ea3fff4233453e8ca160ff440f6789c03"
+  },
+  "figures/rev519/supplement/png/S14_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S14_EN.png",
+    "sha256": "8666259cb7fb2ba835972b6326d30bebf74847e889bd332738d4c2a58ff334cc"
+  },
+  "figures/rev519/supplement/png/S15_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S15_EN.png",
+    "sha256": "18521a64a14de95301a7cd3378eeca2cc3de8c1a6d4cec688c4f409f8fc795bc"
+  },
+  "figures/rev519/supplement/png/S16_EN.png": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/png/S16_EN.png",
+    "sha256": "bb4e93c8be3c91adf502ab1a59b8662ab4c29511a1a12b95ce4413e586c3a75b"
+  },
+  "figures/rev519/supplement/svg/S01_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S01_EN.svg",
+    "sha256": "34f70208f378556ac215e7a422e1aaa768ff4a5ad05bf8edd565b4e7c5ac0a22"
+  },
+  "figures/rev519/supplement/svg/S02_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S02_EN.svg",
+    "sha256": "abced28987de782b9d1b460b9177f0d112e73a809725aa1c52e724d2ac9d89d0"
+  },
+  "figures/rev519/supplement/svg/S03_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S03_EN.svg",
+    "sha256": "07a8d537ee88ecf42f8e0ce5e29a74a0d05d407db751398cdac202525067e725"
+  },
+  "figures/rev519/supplement/svg/S04_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S04_EN.svg",
+    "sha256": "70671fd6659cd7f6fcc90976c9766c13f71b9586b26158bde24c368d2064f0db"
+  },
+  "figures/rev519/supplement/svg/S05_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S05_EN.svg",
+    "sha256": "7d3e0be953aa4a1f79f132deb3b16e2d5c715c997ddd8da6c3a3a2b4200d78c5"
+  },
+  "figures/rev519/supplement/svg/S06_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S06_EN.svg",
+    "sha256": "722eced0dad410324f2005c93bc1d95c2d415a5a66a4ac3f05394362c7bf8673"
+  },
+  "figures/rev519/supplement/svg/S07_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S07_EN.svg",
+    "sha256": "59f5cb69eb7651d06ad2876d5e662b0061cc7c04f482c1969f23710cee5ff1b6"
+  },
+  "figures/rev519/supplement/svg/S08_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S08_EN.svg",
+    "sha256": "e60a5e2ee7bf25f65206fe35a7587a009387ba3a0983f3dd1bbaeed5e9f8e048"
+  },
+  "figures/rev519/supplement/svg/S09_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S09_EN.svg",
+    "sha256": "fc2c4737b14645d4906079623268adb1a172d4751c31f9635d6cdc5d84ca64aa"
+  },
+  "figures/rev519/supplement/svg/S10_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S10_EN.svg",
+    "sha256": "28099c2a1d425b1d0e39eb38335a7533b4d41fb36bff6d84eac20e3272528b50"
+  },
+  "figures/rev519/supplement/svg/S11_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S11_EN.svg",
+    "sha256": "35749e034f3313a944c7f98245da5c1c1b7e78c277b50c5731e2fc2faa5cf7b5"
+  },
+  "figures/rev519/supplement/svg/S12_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S12_EN.svg",
+    "sha256": "1f7e3b9e881424259e2ab90f27561cf0e894009a4791c31ee8aafd391caf3ad8"
+  },
+  "figures/rev519/supplement/svg/S13_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S13_EN.svg",
+    "sha256": "c4874d9b897ccfa7c76a2bc7daf1b86ec0ef2a832114ed5ec070f1cfc8ab0448"
+  },
+  "figures/rev519/supplement/svg/S14_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S14_EN.svg",
+    "sha256": "36e303d0144bdd0835b4051a797550836c71c1a028a55e75a4e7602e33e2c41f"
+  },
+  "figures/rev519/supplement/svg/S15_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S15_EN.svg",
+    "sha256": "1e9d480ed39216266cb4addec9eaed0f8b92c9bdcfe8436e6d1c3293f3cc60c9"
+  },
+  "figures/rev519/supplement/svg/S16_EN.svg": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/svg/S16_EN.svg",
+    "sha256": "4646074c1d8023b90b4b7d9def49a843454cd29a12afb0507192ec3fb178e208"
+  },
+  "figures/rev519/main/render_fig02_to_fig05.py": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/render_fig02_to_fig05.py",
+    "sha256": "94917375c4402d0e3379edb02f1679b9832dbbaafe9fa95de8520dcd401048e5",
+    "changes": "Deposit-relative paths or output destinations only, except documented DEM context omissions."
+  },
+  "figures/rev519/main/Fig06_test_a_episode_timeline_EN.py": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_figures_EN/Fig06_test_a_episode_timeline_EN.py",
+    "sha256": "b271f9459802d310c4c7e69559f0d1ca2ed9e9479aa7307fb407495d7a67406e",
+    "changes": "Deposit-relative paths or output destinations only, except documented DEM context omissions."
+  },
+  "figures/rev519/supplement/src/render_architecture_plots.py": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/src/render_architecture_plots.py",
+    "sha256": "1b2ec68657e49aa3fe4e58e68b968b1d5e32c9feb2e31aa68b98a19c84bb9462",
+    "changes": "Deposit-relative paths or output destinations only, except documented DEM context omissions."
+  },
+  "figures/rev519/supplement/src/render_diagrams.py": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/src/render_diagrams.py",
+    "sha256": "c817e798ff25fbd6feafe788d82c484e4708af8ef5b8ec1fdf08f88bbb645031",
+    "changes": "Deposit-relative paths or output destinations only, except documented DEM context omissions."
+  },
+  "figures/rev519/supplement/src/render_social_scatter.py": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/src/render_social_scatter.py",
+    "sha256": "4f4c1d4bf3e8e8787e9a9e5a38a95d3a7a51319a8afa360f09c9993e2a210ec6",
+    "changes": "Deposit-relative paths or output destinations only, except documented DEM context omissions."
+  },
+  "figures/rev519/supplement/src/render_visual_audit_plots.py": {
+    "source": "major_revision/manuscript_revision/SDR_REV5_19_supplement_figures_EN/src/render_visual_audit_plots.py",
+    "sha256": "c0c7a45af7fa1dadf455fefedd0a1b5f4af51c00acfd617d751be3d0ef83c93c",
+    "changes": "Deposit-relative paths or output destinations only, except documented DEM context omissions."
+  },
+  "validation/rev519/demography/05_DEMOGRAPHIC_ACCOUNTING_BY_RUN.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/05_DEMOGRAPHIC_ACCOUNTING_BY_RUN.csv",
+    "sha256": "0dfce6a62079153289beb92a705812b3d70d7c48d06e625e107acf95ce8fea60"
+  },
+  "validation/rev519/demography/06_MATCHED_DEMOGRAPHIC_CONTRASTS.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/06_MATCHED_DEMOGRAPHIC_CONTRASTS.csv",
+    "sha256": "65db8b5f38c69788172d8027f3d8d3129e41d52760398fa66c875b4f218852f7"
+  },
+  "validation/rev519/demography/07_DEMOGRAPHIC_SUMMARY_BY_BLOCK.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/07_DEMOGRAPHIC_SUMMARY_BY_BLOCK.csv",
+    "sha256": "506440466862b7b7595497e0378b101fc17c9eaa5fafa0c488e80f02e7419a6f"
+  },
+  "validation/rev519/demography/08_DEMOGRAPHIC_MECHANISM_CLASSIFICATION.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/08_DEMOGRAPHIC_MECHANISM_CLASSIFICATION.csv",
+    "sha256": "92b41c7833be401b8e06fe306b3a1ecf74432800115bc3b14ffae2988f2f5cab"
+  },
+  "validation/rev519/demography/09_MORTALITY_COMPONENT_ATTRIBUTION.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/09_MORTALITY_COMPONENT_ATTRIBUTION.csv",
+    "sha256": "08442a6729a6e9aecfce50aa6640f8bf87737d32fe9113da5243f1458b4cbc38"
+  },
+  "validation/rev519/demography/10_RESOURCE_BURDEN_AND_PRODUCTIVITY.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/10_RESOURCE_BURDEN_AND_PRODUCTIVITY.csv",
+    "sha256": "2d7d5d0c92334906cab2107f480069791b58ada54ead5cc57f3191a31553624a"
+  },
+  "validation/rev519/demography/11_DEMOGRAPHIC_WEIGHTED_INDICES.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/11_DEMOGRAPHIC_WEIGHTED_INDICES.csv",
+    "sha256": "73d83db68da9f30d52781bde9771c6b5dd47c5ed14cffb84ec1a01b9902105e7"
+  },
+  "validation/rev519/demography/12_DENOMINATOR_STANDARDIZATION.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/12_DENOMINATOR_STANDARDIZATION.csv",
+    "sha256": "880a38296410c15de0150da7a4f13c2d1a4d763a91dc91b4483067f2f4d87bf1"
+  },
+  "validation/rev519/demography/13_INDEX_COMPONENT_ATTRIBUTION.csv": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/13_INDEX_COMPONENT_ATTRIBUTION.csv",
+    "sha256": "87f19a4e11ad04cd34128b2ae127dfe7a68d722c62b9cb6c3956fc3499c8852e"
+  },
+  "validation/rev519/demography/14_NUMERICAL_VALIDATION.json": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/14_NUMERICAL_VALIDATION.json",
+    "sha256": "c6e7b8ae14c836783e31b38319bd4e9b94e4d07c4dcd9dbfa548b2d0648a2c8a"
+  },
+  "validation/rev519/demography/15_RESEARCH_FINDINGS.md": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/15_RESEARCH_FINDINGS.md",
+    "sha256": "9ccd953b19ab2727ffd2fc66301828da508f47ed3390978e110bef4140a36a52"
+  },
+  "validation/rev519/demography/source_manifest.json": {
+    "source": "research_exports/sdr_dem01_demographic_mechanism_audit/source_manifest.json",
+    "sha256": "39310646e916f231955655b0c7e5bcfbdaba3dea6302a6a9bbc4dc521e85282a"
+  },
+  "validation/rev519/profiles/01_PROFILE_SOURCE_TIMELINE.csv": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/01_PROFILE_SOURCE_TIMELINE.csv",
+    "sha256": "71e0918c0d35cdcab9b9d92005dc3224101fff436f81fb39f6fff88d22fa9750"
+  },
+  "validation/rev519/profiles/02_PROFILE_LINEAGE.md": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/02_PROFILE_LINEAGE.md",
+    "sha256": "78cf4039c685fb6db939ce88758699fa587ed570a137334805395887fe39dce5"
+  },
+  "validation/rev519/profiles/03_PARAMETER_PROVENANCE.csv": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/03_PARAMETER_PROVENANCE.csv",
+    "sha256": "8b7704f6570ae3d16105e9096cd0b30aa42390e1b7e4177737e9256f748a1848"
+  },
+  "validation/rev519/profiles/04_FINAL_PROFILE_IDENTITY_CHECK.json": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/04_FINAL_PROFILE_IDENTITY_CHECK.json",
+    "sha256": "97b923acb1611e4becb51d8fdda583d376b9b1b2b89696e00a7a90801691148b"
+  },
+  "validation/rev519/profiles/05_OPTIMIZATION_RECONSTRUCTION.md": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/05_OPTIMIZATION_RECONSTRUCTION.md",
+    "sha256": "5cfcba4e69214aaf8d3423e7db9a5258606cb95b79c9e033ad3d10bc932cf15e"
+  },
+  "validation/rev519/profiles/06_OPTIMIZATION_OBJECTIVES.csv": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/06_OPTIMIZATION_OBJECTIVES.csv",
+    "sha256": "c8a2876779dea988175871b54350b1f2595c12418f9e10b0bb147177653634bf"
+  },
+  "validation/rev519/profiles/07_SEARCH_SPACE_AND_CONSTRAINTS.csv": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/07_SEARCH_SPACE_AND_CONSTRAINTS.csv",
+    "sha256": "a4a71a851c5cc7f6b73f98a3e881ff3dd3c4dd4d4c4b32594ac51bad0757c1e6"
+  },
+  "validation/rev519/profiles/09_PROVENANCE_CLAIM_LEDGER.csv": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/09_PROVENANCE_CLAIM_LEDGER.csv",
+    "sha256": "934441413f5c2be935ce9358d8f402a3fb02eb33010e7ecad68dfa2f6493979b"
+  },
+  "validation/rev519/profiles/11_OVERLAP_SUMMARY_BY_SERIES.csv": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/11_OVERLAP_SUMMARY_BY_SERIES.csv",
+    "sha256": "716e62ab881f366eb10ae2ab5ede6bbf9f042acb22e6e54a1eeadcbb9aae15fe"
+  },
+  "validation/rev519/profiles/20_PROFILE01_RESEARCH_FINDINGS.md": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/20_PROFILE01_RESEARCH_FINDINGS.md",
+    "sha256": "465ff9bd85ecea02d977bbc0aff2756420de451c82d73c8eed9305c4fcf219f8"
+  },
+  "validation/rev519/profiles/source_manifest.json": {
+    "source": "research_exports/sdr_profile01_selection_provenance_audit/source_manifest.json",
+    "sha256": "8705ae9a4151ff3b7f5cc20370b5fa35762f3e6b716bf92e3f88ccf1699c32de"
+  },
+  "sources/rev519/profile_history/noocracy_regime_model_python55.py": {
+    "source": "_archive/python_versions/noocracy_regime_model_python55.py",
+    "sha256": "a548d03bb75214bf00f3f0f7af006b17017ddd83837896c90cf83a83d0443f0b"
+  },
+  "sources/rev519/profile_history/noocracy_regime_model_python5_optim_fast_parallel.py": {
+    "source": "_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py",
+    "sha256": "01d3ba529ca9dc83162a407e04b1584c44ed8ad605bfb85a37bdbb52fc654539"
+  }
+}

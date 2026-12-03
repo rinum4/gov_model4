@@ -1,0 +1,33 @@
+{
+  "fields": 148,
+  "differences": [
+    "b3",
+    "dG",
+    "m0",
+    "mmax",
+    "muU",
+    "mu_sec",
+    "rG",
+    "sE_R",
+    "sE_ag",
+    "sE_house",
+    "sE_sec",
+    "taxK_rate",
+    "taxW_rate",
+    "thetaSVC",
+    "thetaU",
+    "theta_sec",
+    "thta_inv"
+  ],
+  "S13_fields": 148,
+  "S13_mismatches": [],
+  "raw_B_budget_sum": 0.999999,
+  "source_profile_identity": {
+    "research_exports/sdr_rev4_finalization/release/config/archetypes.csv": true,
+    "research_exports/sdr_rev3/config/archetypes.csv": true,
+    "release_candidate_v9_v91/config/archetypes.csv": true,
+    "release_candidate_v9_v91/data/config/archetypes.csv": true
+  },
+  "nominal_independent_coordinates": 15,
+  "effective_fixed_policy_coordinates": 14
+}

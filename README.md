@@ -2,7 +2,7 @@
 
 This repository contains the computational evidence package for the System Dynamics Review manuscript on automation and investment trade-offs. It covers V9/P0, P1, P2, B1 and V9.1 DISPLACEMENT.
 
-**Deposit status:** replication candidate. A DOI has yet to be assigned. The archived evidence was assembled for REV5.7. A complete mapping to REV5.19 and end-to-end reruns of all historical experiments are pending.
+**Deposit status:** replication candidate aligned with manuscript REV5.19. A DOI has yet to be assigned. The English manuscript's six tables and all 22 English figures were checked against the evidence. Supplement Table S13 contains two discrepancies in the printed configuration B values. See the [REV5.19 audit](docs/REV519_AUDIT.md).
 
 ## Verify the archived evidence
 
@@ -11,9 +11,12 @@ In a disposable checkout, install the pinned Python dependencies and run:
 ```sh
 python -m pip install -r env/requirements_lock.txt
 python -B scripts/verify_release.py
+python -B scripts/verify_rev519.py
 ```
 
 The verifier checks file hashes, rebuilds the D1/D2 diagnostics from archived arrays, matches 8,840 V9.1 endpoints, runs one step for each of the five variants, and regenerates numerical figures. It writes diagnostic outputs into the checkout. See [verification coverage](docs/BLOCKERS.md) and the [file manifest](manifest/FILE_INDEX.csv).
+
+The REV5.19 verifier checks the six printed tables, embedded English figure hashes, profile provenance and the DEM-01 replay. To rebuild all 22 English figures, install Graphviz and run `python -B scripts/verify_rev519.py --render` in a disposable copy.
 
 | Path | Contents |
 | --- | --- |

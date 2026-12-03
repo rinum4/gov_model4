@@ -1,0 +1,56 @@
+{
+  "endpoint_pairs": 19448,
+  "structural_400_pairs": 3536,
+  "structural_400_below_initial": 3536,
+  "node_runs": 428,
+  "annual_runs": 79,
+  "node_mechanisms": {
+    "D4 (D1)": 33,
+    "Not applicable": 7
+  },
+  "annual_mechanisms": {
+    "D4 (D1)": 22,
+    "Not applicable": 16
+  },
+  "annual_main_half_pairs": 2,
+  "annual_main_half_mechanism_changes": 0,
+  "node_balance_max_abs": 1.0436096431476471e-14,
+  "node_log_max_abs": 1.1102230246251565e-16,
+  "annual_quadrature_balance_max_abs": 0.0023839894975483666,
+  "weighted_pairs": 44,
+  "weighted_b_higher": 44,
+  "weighted_b_higher_smaller_investment_gap": 8,
+  "comparable_weighted_delta_main": 40,
+  "D1_recovered_runs": 296,
+  "standardized_pairs": 40,
+  "standardized_b_higher": 120,
+  "denominator_share_ranges": {
+    "P0": [
+      0.03858825223612689,
+      0.15923474064400492,
+      0.26279892345979006
+    ],
+    "P_A": [
+      -0.015880516162948232,
+      0.058202534929527004,
+      0.17098990133680161
+    ],
+    "P_B": [
+      -0.008717997562291016,
+      0.030588280535029138,
+      0.0958380613726167
+    ]
+  },
+  "material_control_share": 0.8212826999842605,
+  "material_share_range": [
+    0.7258344693927721,
+    0.819281753226011,
+    0.8803335366562273
+  ],
+  "material_pairs": 7072,
+  "smaller_B_fossil_per_PY_comparable": 5760,
+  "smaller_B_fossil_per_PY_lower": 4814,
+  "smaller_B_400_fossil_per_PY_comparable": 2652,
+  "smaller_B_400_fossil_per_PY_lower": 2176,
+  "new_integrations": 0
+}

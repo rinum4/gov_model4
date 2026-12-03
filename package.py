@@ -33,7 +33,13 @@ def clean():
  with zipfile.ZipFile(name) as z:
   assert z.testzip() is None
   z.extractall(d)
- p=subprocess.run([sys.executable,'-B','scripts/verify_release.py'],cwd=d,check=True,capture_output=True,text=True)
- Path('manifest/CLEAN_TEST.txt').write_text('Candidate SHA256 '+hashfile(name)+'\nFresh extracted working copy.\n'+p.stdout,encoding='utf8')
- print(p.stdout)
+ logs=[]
+ for args in (['scripts/verify_release.py'],['scripts/verify_rev519.py','--render']):
+  p=subprocess.run([sys.executable,'-B',*args],cwd=d,capture_output=True,text=True)
+  print(p.stdout,flush=True)
+  if p.returncode:
+   print(p.stderr,flush=True)
+   p.check_returncode()
+  logs.append(p.stdout)
+ Path('manifest/CLEAN_TEST.txt').write_text('Candidate SHA256 '+hashfile(name)+'\nFresh extracted working copy.\n'+''.join(logs),encoding='utf8')
 if __name__=='__main__':{'build':build,'clean':clean}[sys.argv[1]]()

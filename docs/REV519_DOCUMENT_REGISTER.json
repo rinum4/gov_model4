@@ -1,0 +1,246 @@
+[
+  {
+    "document": "SDR_REV5_19_EN_MANUSCRIPT.docx",
+    "sha256": "869f9266fc3894de1570bf702dc81b718960497d8683d47628ca5dae90de09fd",
+    "media": [
+      {
+        "member": "word/media/image6.png",
+        "sha256": "2f1b870ab5e9cf3c56e5ffdda981e0a7f23757c4be2396479ee040e936a998d4",
+        "exact_deposit_match": "figures/rev519/main/Fig06_test_a_episode_timeline_EN.png"
+      },
+      {
+        "member": "word/media/image4.png",
+        "sha256": "44f35012432444ac96a962b7e8449c8918190744f56cbb1de5c5e91e158e778d",
+        "exact_deposit_match": "figures/rev519/main/Fig04_saved_trajectories_EN.png"
+      },
+      {
+        "member": "word/media/image5.png",
+        "sha256": "daba0d45497a005b35469c7eea43b71ec3b0c3583e57ab00e764b5bd61eb88b4",
+        "exact_deposit_match": "figures/rev519/main/Fig05_investment_gains_over_time_EN.png"
+      },
+      {
+        "member": "word/media/image2.png",
+        "sha256": "95fc199d7fd4943e44448135ed82ab57914166d93a64c8a8e8a920acf110cb4d",
+        "exact_deposit_match": "figures/rev519/main/Fig02_matched_population_indices_EN.png"
+      },
+      {
+        "member": "word/media/image1.png",
+        "sha256": "4454271005a1039d317dd15c4b76335059bae94905f59d3e6cf4580d2dfcbe62",
+        "exact_deposit_match": "figures/rev519/main/Fig01_baseline_causal_loops_EN.png"
+      },
+      {
+        "member": "word/media/image3.png",
+        "sha256": "4866b408fcfb60efce0e05cd991b74c203cac3ddf8c78576d27431865e670219",
+        "exact_deposit_match": "figures/rev519/main/Fig03_distributional_outcomes_EN.png"
+      }
+    ]
+  },
+  {
+    "document": "SDR_REV5_19_EN_SUPPLEMENT.docx",
+    "sha256": "5f5cbd1585e6b1d74cd59082b10919021332f176580af43602d3ba37a3b6fd49",
+    "media": [
+      {
+        "member": "word/media/image16.png",
+        "sha256": "bb4e93c8be3c91adf502ab1a59b8662ab4c29511a1a12b95ce4413e586c3a75b",
+        "exact_deposit_match": "figures/rev519/supplement/png/S16_EN.png"
+      },
+      {
+        "member": "word/media/image9.png",
+        "sha256": "72419365b88eeaf1f7b096555cbb5161dda4c86b104df12c02cd9a0022b20e5d",
+        "exact_deposit_match": "figures/rev519/supplement/png/S09_EN.png"
+      },
+      {
+        "member": "word/media/image10.png",
+        "sha256": "85243961095c66fa1ac3e302d10c385d781659781794987246c09735fb7dbb8a",
+        "exact_deposit_match": "figures/rev519/supplement/png/S10_EN.png"
+      },
+      {
+        "member": "word/media/image11.png",
+        "sha256": "42cb1a9f3a7f4997678858573c87f7420d5cc1e719354fee4aac995819d12978",
+        "exact_deposit_match": "figures/rev519/supplement/png/S11_EN.png"
+      },
+      {
+        "member": "word/media/image12.png",
+        "sha256": "a81c90cb03caecf5672ae3ee418e61cf00f93a92cf98ec325461791cf7274240",
+        "exact_deposit_match": "figures/rev519/supplement/png/S12_EN.png"
+      },
+      {
+        "member": "word/media/image13.png",
+        "sha256": "e0000c04ea2a296da9ad8623ea9f2f7ea3fff4233453e8ca160ff440f6789c03",
+        "exact_deposit_match": "figures/rev519/supplement/png/S13_EN.png"
+      },
+      {
+        "member": "word/media/image14.png",
+        "sha256": "8666259cb7fb2ba835972b6326d30bebf74847e889bd332738d4c2a58ff334cc",
+        "exact_deposit_match": "figures/rev519/supplement/png/S14_EN.png"
+      },
+      {
+        "member": "word/media/image15.png",
+        "sha256": "18521a64a14de95301a7cd3378eeca2cc3de8c1a6d4cec688c4f409f8fc795bc",
+        "exact_deposit_match": "figures/rev519/supplement/png/S15_EN.png"
+      },
+      {
+        "member": "word/media/image7.png",
+        "sha256": "118fc51733038b278820982e628dc55c563e05ce77612a7688b497f62cb3d1eb",
+        "exact_deposit_match": "figures/rev519/supplement/png/S07_EN.png"
+      },
+      {
+        "member": "word/media/image6.png",
+        "sha256": "58417082ef9db9f3a3e9eacd4fceac5ef0b3f9f18f0384631c5a4fd92ac0bfb2",
+        "exact_deposit_match": "figures/rev519/supplement/png/S06_EN.png"
+      },
+      {
+        "member": "word/media/image1.png",
+        "sha256": "0da717cc4d2a9c3069108d4be1b6d0db06970ae3613a87bc77cfa9c10db22ec4",
+        "exact_deposit_match": "figures/rev519/supplement/png/S01_EN.png"
+      },
+      {
+        "member": "word/media/image8.png",
+        "sha256": "fcf0f46153acf93287106427dbc6fde6d7f1a64c0b3f3ed73e01eea9bb375ba1",
+        "exact_deposit_match": "figures/rev519/supplement/png/S08_EN.png"
+      },
+      {
+        "member": "word/media/image2.png",
+        "sha256": "c5a50f1d13eb38510c451bd1fd9a6f6f1996b9a4bd5756e4bd1d761f97dc9709",
+        "exact_deposit_match": "figures/rev519/supplement/png/S02_EN.png"
+      },
+      {
+        "member": "word/media/image4.png",
+        "sha256": "4c9351aea5b539c2d578c691c79849580669f5d4c5a47d0409f20b131b7d9f8a",
+        "exact_deposit_match": "figures/rev519/supplement/png/S04_EN.png"
+      },
+      {
+        "member": "word/media/image5.png",
+        "sha256": "68d93d1df119803818dadd026e87e4d96eec177a40b9023ee0aeece79a1b1646",
+        "exact_deposit_match": "figures/rev519/supplement/png/S05_EN.png"
+      },
+      {
+        "member": "word/media/image3.png",
+        "sha256": "3743dbaeeb03170a4220f1dd0717246f86a0fa4759f26692d34bef80125ebf7f",
+        "exact_deposit_match": "figures/rev519/supplement/png/S03_EN.png"
+      }
+    ]
+  },
+  {
+    "document": "SDR_REV5_19_RU_MANUSCRIPT.docx",
+    "sha256": "42d61de141516e8ac1c949eac718c5460f95b79b1de872f522c24235c377848a",
+    "media": [
+      {
+        "member": "word/media/image6.png",
+        "sha256": "497000c045e3bee1afa7a1025dfd42818d4fd8e27e6e88f8d1494963c560ea52",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image4.png",
+        "sha256": "b107260f3bfe2b20f6258d9b89201d6e288a806ba4d5c9b1f29db6899838f363",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image5.png",
+        "sha256": "289c96c40fd6ec429a69972ad90eaf2196dc977f9aa86aab106d7855f6d729c7",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image2.png",
+        "sha256": "ee7809054ad7ac515b3923ec6b70b0016dead925a9df745326671059123ee21b",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image1.png",
+        "sha256": "2c1b0d4fd367035d77de5fca73bdf9d0f0463ea4ecf074339c43d330e2a25c0f",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image3.png",
+        "sha256": "fb74275218ac36de94589e17ca42232b5d682cd276b50d69589633b194968059",
+        "exact_deposit_match": null
+      }
+    ]
+  },
+  {
+    "document": "SDR_REV5_19_RU_SUPPLEMENT.docx",
+    "sha256": "b94c244473587cbfa57c41bf38d826289e1689eb50a20b44a58da361ef4ac0d2",
+    "media": [
+      {
+        "member": "word/media/image16.png",
+        "sha256": "8b5c1bb0e35d83ac355000d431dadfd14292b828394f763283a8a0dd85253bbe",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image9.png",
+        "sha256": "7cd1b8427d7763de12df93f4d2836ed0aa34c445c278e423c4eeb9bceafda068",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image10.png",
+        "sha256": "a48f275a401c9a8ef4970acc8671a019ff146d899a5c1809b92dd083e0cc1810",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image11.png",
+        "sha256": "a173304b32933ea7ed6b424e93a24052c31448f9e9693d1eefea54a4bf8c51d8",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image12.png",
+        "sha256": "8bd1e56eacb2dd8761073541aba5542bcc5dd3ff52bebc31c3900e5ea2667279",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image13.png",
+        "sha256": "b335064215dc8abe81aba709bdd23bfceb3db118caed72cafc5ab5a7486594a1",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image14.png",
+        "sha256": "3123a12efdefb2ce6daec781e1f7334d834f2679212c1cce13ba07815e44aa34",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image15.png",
+        "sha256": "02fb55c3a29f1ea6c1874d43c29a6c399bcc2095413ebd45984657f87cf0e7aa",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image7.png",
+        "sha256": "3585c0e85ae5cd5cf2289e7778a6870da7e27aa238dba2b09727c6583532856f",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image6.png",
+        "sha256": "4dd003483e029b2110a54df054626b1fd10f44f212e3d64e5dc9ff28f02d28b9",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image1.png",
+        "sha256": "7cff7212d2b40556699cad6f1fe2272c5638d3276e3bbe1d5db41f09e26a8b5f",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image8.png",
+        "sha256": "d9a01b7e7409a5bc1521d79ce7d8bb38f18b410ae77a1787017a72859118f64b",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image2.png",
+        "sha256": "9a034a77761c47c4565380e214570e2213983f50a29e0ed523267852ada8b2fb",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image4.png",
+        "sha256": "548ff705660767ae7d2ae183aeed4795abf9a81e657d6af1202a58665221719b",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image5.png",
+        "sha256": "da84435c470f13be3c17fb68a0423e297c5091b39495739fc33144b9796d738b",
+        "exact_deposit_match": null
+      },
+      {
+        "member": "word/media/image3.png",
+        "sha256": "135aa4bf31d55aee5f2fdea6cc04f275827a2e32960028654298c4f33fc618b3",
+        "exact_deposit_match": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+parameter,minimum,maximum,role,normalization,source
+m0,0.35,0.9,DEFAULT_POLICY_BOUNDS,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+mmax,0.6,1.4,DEFAULT_POLICY_BOUNDS,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+muU,0.4,2.0,DEFAULT_POLICY_BOUNDS,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+mu_sec,0.2,1.4,DEFAULT_POLICY_BOUNDS,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+sE_ag,0.05,0.6,DEFAULT_POLICY_BOUNDS,simplex,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+sE_house,0.05,0.6,DEFAULT_POLICY_BOUNDS,simplex,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+sE_R,0.05,0.7,DEFAULT_POLICY_BOUNDS,simplex,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+sE_sec,0.02,0.3,DEFAULT_POLICY_BOUNDS,simplex,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+taxK_rate,0.05,0.8,DEFAULT_POLICY_BOUNDS,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+taxW_rate,0.05,0.8,DEFAULT_POLICY_BOUNDS,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+theta_sec,0.02,0.5,DEFAULT_POLICY_BOUNDS,simplex,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+thetaSVC,0.02,0.6,DEFAULT_POLICY_BOUNDS,simplex,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+thetaU,0.02,0.4,DEFAULT_POLICY_BOUNDS,simplex,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+thta_inv,0.1,0.7,DEFAULT_POLICY_BOUNDS,simplex,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+gamma,0.55,0.75,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+beta,0.9,1.2,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+kR,0.08,0.12,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+Yld0,28.0,42.0,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+d_soil,0.02,0.04,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+dT,0.02,0.035,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+a4,0.18,0.32,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+dG,0.022,0.038,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+waste,0.15,0.25,DEFAULT_WORLD_RANGES,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py
+m0<=mmax,,,hard constraint,,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py

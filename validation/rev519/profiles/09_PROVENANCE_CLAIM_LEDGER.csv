@@ -1,0 +1,11 @@
+claim,evidence_class,source,note
+A identity,DIRECTLY_DOCUMENTED,"major_revision/runner/canonical.py:11,55–63",_archive/python_versions/noocracy_regime_model_python55.py:777–804
+A founder motivation or selection objective,NOT_RECOVERED,_archive/python_versions/noocracy_regime_model_python55.py:777–804,literal assignments only
+B identity and declared welfare GA origin,DIRECTLY_DOCUMENTED,_archive/python_versions/noocracy_regime_model_python55.py:674–701,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py:784–810
+14 B coordinates inherited,CORROBORATED,research_exports/sdr_rev4_finalization/release/validation/noocracy_profile_trace.json,_archive/python_versions/noocracy_regime_model_python55.py:674–701
+B exact run and selection rationale,NOT_RECOVERED,research_exports/sdr_rev4_finalization/release/validation/noocracy_profile_trace.json,no exact-vector fitness or run record
+archive GA objective and conditional P100 floor,DIRECTLY_DOCUMENTED,"_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py:1617–1744,1917–1937",not established as exact B settings
+summary workbook contains different candidate,DIRECTLY_DOCUMENTED,_archive/generated_outputs/policy_opt_summary.xlsx:Sheet1 row 2,0.7914720015 and 0.0719741758
+candidate 0 is a later baseline,DIRECTLY_DOCUMENTED,_archive/legacy_directories/noocracy_sim_legacy/3_random_search_surv/architecture_random_search_compact.csv:21,"noocracy_v6_architecture_optimizer.py:220,234,323–326"
+S13 148 fields and 17 differences,DIRECTLY_DOCUMENTED,research_exports/sdr_rev4_finalization/release/config/archetypes.csv,major_revision/manuscript_revision/SDR_REV5_17_RU_SUPPLEMENT.docx
+full selection-evaluation overlap,NOT_RECOVERED,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py:1908–1937,exact origin and informal screening unknown

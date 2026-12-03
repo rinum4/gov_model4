@@ -1,0 +1,245 @@
+[
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python51.py",
+    "sha256": "9c3e1ae946a03779e17fe8355f33fa94a058e1ce0d094f6968552f82f1cbc745",
+    "bytes": 37066,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python52.py",
+    "sha256": "d010ff8c5e660b99db825e9e3664f04173869dff031576bf10dcef25958dea4a",
+    "bytes": 42900,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python53.py",
+    "sha256": "6c063c03b3746c10f9da2be9c8ab01ddbde7c8e60fd903d39bf18e01fc67e813",
+    "bytes": 48229,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python54.py",
+    "sha256": "d6f0f468a4167cdd50fdc6edae83af81e4813701eee68ba0542fc097ed04442d",
+    "bytes": 57803,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python55.py",
+    "sha256": "a548d03bb75214bf00f3f0f7af006b17017ddd83837896c90cf83a83d0443f0b",
+    "bytes": 71765,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python55_vensim_sync.py",
+    "sha256": "3d75cf1c8f7a8401fd875e36ba87c4a69fc9bd05c28d74c3873703cc4a1bdf7c",
+    "bytes": 71874,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py",
+    "sha256": "01d3ba529ca9dc83162a407e04b1584c44ed8ad605bfb85a37bdbb52fc654539",
+    "bytes": 59017,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel_moo.py",
+    "sha256": "c46a41b8941a74bf49f91a0d0110af1130042f57ce5fbff43c956bafb108ed72",
+    "bytes": 68092,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel_moo_vensim_sync.py",
+    "sha256": "614be5f208fcc315669095b15198c97409efb7c32066693011080d8c6bc4ff70",
+    "bytes": 64967,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/python_versions/noocracy_regime_model_python6_third_order_architecture.py",
+    "sha256": "7651effe4a3199602064142d36863e39fe75ba980a1855806a40bd843de5b013",
+    "bytes": 105768,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "major_revision/runner/canonical.py",
+    "sha256": "9ee9e058ceea8de6678a297ee9f01aea44384d1f39a7c5ad14b2f5adb085ecd8",
+    "bytes": 7454,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "research_exports/sdr_rev4_finalization/release/validation/noocracy_profile_trace.json",
+    "sha256": "1da68f349e7c478a2e5fb3f47d2e21a5a0c615810f90c466d8eb5cc3928053d1",
+    "bytes": 3209,
+    "source_type": ".json",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "major_revision/manuscript_revision/SDR_REV5_17_RU_SUPPLEMENT.docx",
+    "sha256": "99c0117816f38f8ca01a33a74d5bd3e6d38bcb9b6f09cbcebca39d5c1cc33c04",
+    "bytes": 5441155,
+    "source_type": ".docx",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "research_exports/sdr_dem01_demographic_mechanism_audit/06_MATCHED_DEMOGRAPHIC_CONTRASTS.csv",
+    "sha256": "65db8b5f38c69788172d8027f3d8d3129e41d52760398fa66c875b4f218852f7",
+    "bytes": 14910509,
+    "source_type": ".csv",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/legacy_directories/noocracy_sim_legacy/3_random_search_surv/architecture_random_search_compact.csv",
+    "sha256": "b5db412a600a39e95e106ea8be107db276071acff70842d2647480e757f2b9c6",
+    "bytes": 28940,
+    "source_type": ".csv",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/generated_outputs/policy_opt_summary.xlsx",
+    "sha256": "2656677eebce45e63332ab80296d34b66d94f827fee9fb7cd4946e1ce5ce33d2",
+    "bytes": 5930,
+    "source_type": ".xlsx",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/generated_outputs/policy_opt_details.xlsx",
+    "sha256": "e8ae4b9ab5bb0a8820da0242fc229df9d7a6aa5c746e4dee21b845cfd0e35edd",
+    "bytes": 6897,
+    "source_type": ".xlsx",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/generated_outputs/policy_pareto_frontier.xlsx",
+    "sha256": "6a52ea001faf854683939c47c534a4cb2f8f008ff6421acfbf0652ce0dd03181",
+    "bytes": 19317,
+    "source_type": ".xlsx",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/legacy_directories/exps/policy_pareto_frontier.xlsx",
+    "sha256": "4df1d98f9f35b4a82f6094a057bfc393368cfe386fd5149662886604dec6e5b3",
+    "bytes": 34535,
+    "source_type": ".xlsx",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "research_exports/sdr_rev4_finalization/release/config/archetypes.csv",
+    "sha256": "2c34303dfdc941962dffc4b55bd9d47eee2cc7061eab32edd73573387af568c7",
+    "bytes": 2323,
+    "source_type": ".csv",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "research_exports/sdr_rev3/config/archetypes.csv",
+    "sha256": "2c34303dfdc941962dffc4b55bd9d47eee2cc7061eab32edd73573387af568c7",
+    "bytes": 2323,
+    "source_type": ".csv",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "release_candidate_v9_v91/config/archetypes.csv",
+    "sha256": "2c34303dfdc941962dffc4b55bd9d47eee2cc7061eab32edd73573387af568c7",
+    "bytes": 2323,
+    "source_type": ".csv",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "release_candidate_v9_v91/data/config/archetypes.csv",
+    "sha256": "2c34303dfdc941962dffc4b55bd9d47eee2cc7061eab32edd73573387af568c7",
+    "bytes": 2323,
+    "source_type": ".csv",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "major_revision/runner/paired.py",
+    "sha256": "f54eddeb9aa241e692f99c5c9d62da0a570c5d2ed266da2a5c278ef379f6615f",
+    "bytes": 9734,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "major_revision/runner/v9_pareto_practical.py",
+    "sha256": "204c0b6caf3a8dd293a91a8d3e41ce337fb9fad4842b9ce3026392328488221a",
+    "bytes": 9387,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "research_exports/sdr_rev4_finalization/02_COORDINATED_PROFILE_PROVENANCE.md",
+    "sha256": "70614ac5bda85a5e0ba755a380934bc1143c9d25e197a425d029a82489ea6eff",
+    "bytes": 3852,
+    "source_type": ".md",
+    "git_last_commit": "",
+    "relevance": "primary table, archive or provenance reference",
+    "limitation": "file identity is not a dated origin-run receipt"
+  },
+  {
+    "path": "_archive/legacy_directories/noocracy_sim_legacy/3_random_search_surv/noocracy_v6_architecture_optimizer.py",
+    "sha256": "2dddfd41a643baa4f0b6e2255e75511ed3f37af3c872e257fb743fb12a8ffecc",
+    "bytes": 13929,
+    "source_type": ".py",
+    "git_last_commit": "",
+    "relevance": "historical implementation/lineage",
+    "limitation": "file identity is not a dated origin-run receipt"
+  }
+]

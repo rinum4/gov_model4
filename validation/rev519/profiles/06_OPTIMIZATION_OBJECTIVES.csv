@@ -1,0 +1,5 @@
+family,target,formula,weights,discount,scope,source
+legacy GA,maximize mean legacy U_pop(T) minus soft viability penalties,"mean(U_pop)-lambda*sum(max(0,floor_j-mean(z_j)))","wn=(0.35,0.30,0.20,0.15,-0.25); cm0=0.268; food_pc0=1.39",none,archived implemented method; not authenticated settings of exact B run,_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel.py:1617–1744
+legacy MOO,maximize mean U_pop and mean U_elit,minimize negative mean of each; hard viability floors,distinct objectives; optional normalized-sum compromise,none,"separate archived routine, not source of exact B","_archive/python_versions/noocracy_regime_model_python5_optim_fast_parallel_moo.py:1762–1840,1956"
+exact B,welfare-oriented GA per factory docstring,exact executed objective and settings NOT_RECOVERED,,,Noocracy-opt exact 14 literals; source-run receipt absent,_archive/python_versions/noocracy_regime_model_python55.py:674–701
+A,NOT_RECOVERED,,,,literal factory; no attached selection record,_archive/python_versions/noocracy_regime_model_python55.py:777–804

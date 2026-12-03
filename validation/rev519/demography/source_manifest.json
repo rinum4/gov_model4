@@ -1,0 +1,416 @@
+[
+  {
+    "path": "research_exports/sdr_rev4_finalization/release/config/archetypes.csv",
+    "sha256": "2c34303dfdc941962dffc4b55bd9d47eee2cc7061eab32edd73573387af568c7",
+    "bytes": 2323,
+    "role": "frozen A/B parameters",
+    "grain": "parameters",
+    "rows": 2,
+    "columns": "archetype;lambda_spend;kR_gross;dt;final_time;eps;A12;H12;Q12;EH12;ER12;L12;P12;T12;G12;SEC0;SEC12;Ineq12;cb12;fc12;fd12;F12;Ed12;Eag12;ff12;a1;a2;a3;a4;a5;a6;b1;b2;b3;alphaA;alphaR;beta;phi;psi;chi;lambda_;nu;aplha0;aplhaA;aplhaH;aplhaQ;b0;xi_b;d0;delta_f;delta_E;delta_C;dC;dG;dT;rC;rG;rT;r_soil;d_soil;e0;eP;eY;eta0;eta_min;q_min;gamma;kR;R0;weA;weH;wEQ;s_eta;cA;cH;cQ;csec;epsA;epsH;epsQ;kappaA;kappaH;kappaE;kappaP;kappa_pA;kappa_pH;kappaC;L0;L_other;gamma_sol;tau_sol;l1;l2;l3;l4;omegaG;omegaT;f_stab_min;Tmax;Gmax;kA;kH;kQ;s0A;s0W;sK;p0;ro_fert;Yld0;waste;yyA;yyR;wy;ws;wc;wsec;wr;ww_cm;ww_f;ww_t;ww_c;ww_cr;cm0;food_pc0;yy_elit0;c_star;gamma_priv;mmin;tauA;tauH;tauQ;theta_priv_inv;theta_priv_A;theta_priv_H;theta_priv_Q;m0;mu_sec;muU;mmax;sE_ag;sE_R;sE_sec;sE_house;taxK_rate;taxW_rate;thetaU;thetaSVC;theta_sec;thta_inv"
+  },
+  {
+    "path": "research_exports/sdr_rev5_5_visual_finalization/data/legacy_kernel_reference.txt",
+    "sha256": "a548d03bb75214bf00f3f0f7af006b17017ddd83837896c90cf83a83d0443f0b",
+    "bytes": 71765,
+    "role": "historical kernel equations",
+    "grain": "code"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/scripts/observe.py",
+    "sha256": "0981e057bd104094e70d9a49a4639e4c27c2a86d53fc06084ed01e12a2655840",
+    "bytes": 6614,
+    "role": "recorded node labels and observed-state parity checks",
+    "grain": "code"
+  },
+  {
+    "path": "research_exports/sdr_v9_v91_cross_regime_architecture_audit/03_MATCHED_POLICY_LEVELS.csv",
+    "sha256": "94e19076c465cba9d8ef8fa4a9df791c261a308dffab6ba18784e7e381adc635",
+    "bytes": 24535893,
+    "role": "prior independent endpoint contrasts",
+    "grain": "pair endpoints",
+    "rows": 17680,
+    "columns": "version;mode;tau;h;T;world;policy;index_M;private_M;public_M;parent_M;U_e_M;U_n_M;initial_sha_M;U_n_control_M;U_e_control_M;d_n_M;d_e_M;U_n_half_M;U_e_half_M;d_n_half_M;d_e_half_M;band_U_n_M;band_U_e_M;band_d_n_M;band_d_e_M;index_C;private_C;public_C;parent_C;U_e_C;U_n_C;initial_sha_C;U_n_control_C;U_e_control_C;d_n_C;d_e_C;U_n_half_C;U_e_half_C;d_n_half_C;d_e_half_C;band_U_n_C;band_U_e_C;band_d_n_C;band_d_e_C;U_n_C_minus_M;U_e_C_minus_M;d_n_C_minus_M;d_e_C_minus_M;P_C_minus_M;R_C_minus_M;Ph_C_minus_M;A_C_minus_M;A_pop_C_minus_M;absolute_band_n;effect_band_n;absolute_outside_band_n;absolute_band_e;effect_band_e;absolute_outside_band_e;D_increment_negative_but_D_level_positive;D_increment_positive_but_D_level_negative;LEVEL_COMPARABILITY;LEVEL_COMPARABILITY_FLAG;LEVEL_COMPARABILITY_REASON;POLICY_FEASIBILITY_COMPARABILITY",
+    "h": "2 distinct; 0.015625..0.03125",
+    "tau": "5 distinct; 25..400",
+    "world": "4 distinct; world-000..world-003",
+    "policy": "221 distinct; p000..p220"
+  },
+  {
+    "path": "major_revision/evidence/v9_1_ip02_full_displacement/IP02_MECHANISM_TRAJECTORIES.csv",
+    "sha256": "0888eb14040a4d1444273c51391fefb10e9d237b22b412c7b1fdaa8bdcdc4709",
+    "bytes": 7461326,
+    "role": "addressed annual Birth and Deaths",
+    "grain": "annual snapshots",
+    "rows": 6262,
+    "columns": "A;A_pop;Bg;C;Fs;G;H;L_arb;L_sol;P;Ph;Q;R;T;U_elit;U_pop;Y;YA;YR;Food;food_pc;Eg;RenNet;FossilNet;FossilUnchanged;Displaced;Etech;Enet;Eavail;Ehouse;Eag;ER;Esec;EserviceA;ResourceUse;Pext;Ceff;Birth;Deaths;TU;SVC;SEC;Itot;I_priv;Rent;Rent_pop;Div_priv;TaxK;TaxW;wagePool;wagePool_net;Rent_net;I_priv_A;I_priv_H;I_priv_Q;aplha;PW;PA;Eg_requested;eta;qR;xi;YA_ceiling;YA_energy_elasticity;t;index;h;energy;tech",
+    "tech": "1 distinct; BASE..BASE",
+    "energy": "2 distinct; DISPLACEMENT..V0",
+    "h": "1 distinct; 0.03125..0.03125",
+    "t": "101 distinct; 0..100"
+  },
+  {
+    "path": "major_revision/evidence/v9_1_ip02_full_displacement/IP02_V0_H.csv",
+    "sha256": "4f2c7773316885fa19dd0ccf5a38cedfb60d6a77b60155460d532c952563a3dd",
+    "bytes": 16239535,
+    "role": "archived endpoint and left integrals",
+    "grain": "endpoint and integrals",
+    "rows": 8840,
+    "columns": "index;arm;mode;b0;d0;shadow;h;world;arch;tau;private;public;parent;A;A_pop;Bg;C;Fs;G;H;L_arb;L_sol;P;Ph;Q;R;T;U_elit;U_pop;Y;YA;YR;Food;food_pc;Eg;RenNet;FossilNet;FossilUnchanged;Displaced;Etech;Enet;Eavail;Ehouse;Eag;ER;Esec;EserviceA;ResourceUse;Pext;Ceff;Birth;Deaths;TU;SVC;SEC;Itot;I_priv;Rent;Rent_pop;Div_priv;TaxK;TaxW;wagePool;wagePool_net;Rent_net;I_priv_A;I_priv_H;I_priv_Q;aplha;PW;PA;Eg_requested;eta;qR;xi;YA_ceiling;YA_energy_elasticity;food_early;energy_early;food_late;energy_late;fossil_integral;renewable_integral;avoided_gross;available_integral;integral_Y;integral_wagePool;integral_Rent;integral_Rent_pop;integral_TaxW;integral_TaxK;integral_TU;integral_SVC;integral_SEC;integral_Itot;integral_Div_priv;integral_I_priv;integral_I_priv_A;integral_I_priv_H;integral_I_priv_Q;integral_Food;integral_Eavail;integral_Eg;integral_RenNet;integral_Etech;energy;tech;policy;R_zero;Ph_zero;first_breach;fossil_cap_bound;alpha_min;alpha_max;wage_min;ledger;Food0;Eavail0;P0",
+    "tech": "1 distinct; BASE..BASE",
+    "energy": "1 distinct; V0..V0",
+    "arm": "1 distinct; V0..V0",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "h": "1 distinct; 0.03125..0.03125",
+    "tau": "5 distinct; 25..400",
+    "world": "4 distinct; world-000..world-003",
+    "policy": "221 distinct; p000..p220"
+  },
+  {
+    "path": "major_revision/evidence/v9_1_ip02_full_displacement/IP02_DISPLACEMENT_H.csv",
+    "sha256": "3246958eb7bb7aafc924233c4323c038f43d61176bf30d13e4d822060ed5f4bd",
+    "bytes": 18038717,
+    "role": "archived endpoint and left integrals",
+    "grain": "endpoint and integrals",
+    "rows": 8840,
+    "columns": "index;arm;mode;b0;d0;shadow;h;world;arch;tau;private;public;parent;A;A_pop;Bg;C;Fs;G;H;L_arb;L_sol;P;Ph;Q;R;T;U_elit;U_pop;Y;YA;YR;Food;food_pc;Eg;RenNet;FossilNet;FossilUnchanged;Displaced;Etech;Enet;Eavail;Ehouse;Eag;ER;Esec;EserviceA;ResourceUse;Pext;Ceff;Birth;Deaths;TU;SVC;SEC;Itot;I_priv;Rent;Rent_pop;Div_priv;TaxK;TaxW;wagePool;wagePool_net;Rent_net;I_priv_A;I_priv_H;I_priv_Q;aplha;PW;PA;Eg_requested;eta;qR;xi;YA_ceiling;YA_energy_elasticity;food_early;energy_early;food_late;energy_late;fossil_integral;renewable_integral;avoided_gross;available_integral;integral_Y;integral_wagePool;integral_Rent;integral_Rent_pop;integral_TaxW;integral_TaxK;integral_TU;integral_SVC;integral_SEC;integral_Itot;integral_Div_priv;integral_I_priv;integral_I_priv_A;integral_I_priv_H;integral_I_priv_Q;integral_Food;integral_Eavail;integral_Eg;integral_RenNet;integral_Etech;energy;tech;policy;R_zero;Ph_zero;first_breach;fossil_cap_bound;alpha_min;alpha_max;wage_min;ledger;Food0;Eavail0;P0",
+    "tech": "1 distinct; BASE..BASE",
+    "energy": "1 distinct; DISPLACEMENT..DISPLACEMENT",
+    "arm": "1 distinct; V1..V1",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "h": "1 distinct; 0.03125..0.03125",
+    "tau": "5 distinct; 25..400",
+    "world": "4 distinct; world-000..world-003",
+    "policy": "221 distinct; p000..p220"
+  },
+  {
+    "path": "major_revision/evidence/v9_pf_robustness/V9_PF_POLICY_LEVEL.csv",
+    "sha256": "dca306989ec24e144908e1ffc3b29e4db8a4d052c40d44d5076277b88d7b9e73",
+    "bytes": 57306215,
+    "role": "P0/P1/P2 structural grid",
+    "grain": "endpoint and integrals",
+    "rows": 47736,
+    "columns": "variant;tech;arch;tau;world;cell;private;public;source_id;W0_pop;W0_owners;J_pop;J_owners;T_pop;T_owners;structural_pop;structural_owners;pareto_world;pareto_mean;mean_win;all_world_win;max_alpha;first_R_cap;first_Ph_cap;R_cap_steps;Ph_cap_steps;m_low_steps;m_high_steps;capital_guard_steps;E_zero_steps;Y_zero_steps;min_X;min_L;min_L_demand;min_E;min_Y;int_YA;int_YR;int_Y;int_A_tot;int_Leff;int_Ldemand;int_Ehouse;int_Eavail;int_U;int_m;int_aplha;int_wagePool;int_Rent;int_Rent_pop;int_Rent_net;int_TaxK;int_TaxW;int_Bg;int_P;int_G;int_T;int_C;int_Eg;int_Itot;int_TU;int_SVC;int_SEC;end_A;end_A_pop;end_Bg;end_C;end_Fs;end_G;end_H;end_L_arb;end_L_sol;end_P;end_Ph;end_Q;end_R;end_T;end_U_elit;end_U_pop",
+    "variant": "3 distinct; P0..P2",
+    "tech": "3 distinct; base..labor",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "tau": "5 distinct; 25..400",
+    "world": "4 distinct; world-000..world-003"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/validation/demography_world_policy_contrasts.csv",
+    "sha256": "b6d4e095fe7f6fc380b4786464772e3139eb53202b975aa0aed6dc20bcd3e529",
+    "bytes": 4935282,
+    "role": "full structural demographic endpoints",
+    "grain": "endpoint and year 50",
+    "rows": 14144,
+    "columns": "variant;arch;tau;policy_id;world_id;run_id;P0;P100;P_control_100;delta_P_T;delta_P_T_pct;own_change;delta_PK_T;delta_P_nonowners_T;delta_Un;delta_Ue;terminal_mean;terminal_all4;terminal_duration_mean;terminal_duration_all4;P50;P_control_50",
+    "variant": "4 distinct; B1..P2",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "tau": "2 distinct; 100..400",
+    "world_id": "4 distinct; world-000..world-003"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_structural_validation/validation/score_flow_components.csv",
+    "sha256": "408cd8c697e5534ab7dd994e8498a259fae2fc10bf00f86f119182770a247a0d",
+    "bytes": 10622052,
+    "role": "weighted left-integrated index terms",
+    "grain": "integrated components",
+    "rows": 141440,
+    "columns": "variant;arch;tau;policy_id;world_id;group;component;integral",
+    "variant": "4 distinct; B1..P2",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "tau": "2 distinct; 100..400",
+    "world_id": "4 distinct; world-000..world-003"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_B1_CAND_COORDINATED_LIKE_100_0.015625.npz",
+    "sha256": "16f411468aedcaf533be2cef908b206368541cffea979f8dbc40a499b8a0dc34",
+    "bytes": 2803030,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_B1_CAND_COORDINATED_LIKE_100_0.03125.npz",
+    "sha256": "a65b58af7cf27390e00fafea8f2af6039bcc52a7eae4582206aacbadb2cbf748",
+    "bytes": 2351228,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_B1_CAND_COORDINATED_LIKE_400_0.03125.npz",
+    "sha256": "9bbff50703ea98784cb38c448938b32fa9167b3e05de7631eded3f68bfdd552f",
+    "bytes": 2329947,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_B1_CAND_MARKET_LIKE_100_0.015625.npz",
+    "sha256": "2457024e91e9189ca8029e04ea1fa2f09e999776187dfcfec2288d54507371e9",
+    "bytes": 10274747,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_B1_CAND_MARKET_LIKE_100_0.03125.npz",
+    "sha256": "10d3490578353da044b8c8617c614df4fa960a42314192e3ca0e03dc26836c6e",
+    "bytes": 8627148,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_B1_CAND_MARKET_LIKE_400_0.015625.npz",
+    "sha256": "3e7c3ab64aa85a0cbc8b1eaa3aefee786eb50a5182f03b45e493dc01ae332a60",
+    "bytes": 8589622,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_B1_CAND_MARKET_LIKE_400_0.03125.npz",
+    "sha256": "caa55712dac0b1902da8bbf711889a04aa68f1dbb1951c604dea17ba2323e56e",
+    "bytes": 12617625,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P0_CAND_COORDINATED_LIKE_100_0.03125.npz",
+    "sha256": "3a38bcc8e2a22b16e148d511263c55d0099c8d68f7fd929ae8099952b80f490c",
+    "bytes": 1144144,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P0_CAND_COORDINATED_LIKE_400_0.03125.npz",
+    "sha256": "2760325de36683580389d858c34736ebd0e4269d75a0d12d9d91deff279a830a",
+    "bytes": 2335270,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P0_CAND_MARKET_LIKE_100_0.015625.npz",
+    "sha256": "d23ae206ea21a386ea145d69785b72d91702ff7dd5c34513a5d9731e48277cca",
+    "bytes": 1240341,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P0_CAND_MARKET_LIKE_100_0.03125.npz",
+    "sha256": "ca570ebd2acfe2753a9749eca5aa4156316797dbac0497990dff00d9337c3bee",
+    "bytes": 1145324,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P0_CAND_MARKET_LIKE_400_0.03125.npz",
+    "sha256": "f91d67a737f11906befadabcb9a37a795281a1eb4871093b233f23f89a06a302",
+    "bytes": 11352709,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P1_CAND_COORDINATED_LIKE_100_0.03125.npz",
+    "sha256": "7378ce3cd9a1476a45014fff8005279b615adbef8b6805bb3c94112fe8e9c836",
+    "bytes": 1144158,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P1_CAND_COORDINATED_LIKE_400_0.03125.npz",
+    "sha256": "67803cf0513a039182e7343d551d0dc9fefb4ebee405d5d4c69a15ea29fef1f9",
+    "bytes": 2338428,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P1_CAND_MARKET_LIKE_100_0.03125.npz",
+    "sha256": "b79f0edea7bd3be16246a207751d993fc28e5264bae5e73c7e4990a64e44bdf6",
+    "bytes": 12623732,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P1_CAND_MARKET_LIKE_400_0.03125.npz",
+    "sha256": "c196ecd9fccaaf9dbff340819d73dbe8d2d90aac47f6f314da1b9b48c1198295",
+    "bytes": 17713136,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P2_CAND_COORDINATED_LIKE_100_0.03125.npz",
+    "sha256": "20e24e0a311b8f9d1c4b5ff76fdbc5687c1276e3deca61e9193fc0e55ef02d7f",
+    "bytes": 1144429,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P2_CAND_COORDINATED_LIKE_400_0.03125.npz",
+    "sha256": "79f061bc7275c89bc6e8031ce0a50ab9a444a6dca682943a3bd994671aa429a3",
+    "bytes": 2340429,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P2_CAND_MARKET_LIKE_100_0.015625.npz",
+    "sha256": "7b2017083ddbabff4fe7f457a1c82fec3fe2cdb0a4e3ae5913483968e0898ad7",
+    "bytes": 1245485,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P2_CAND_MARKET_LIKE_100_0.03125.npz",
+    "sha256": "93c8fd95c300fc8ce82378cefb1d59a1e56d1ad4b26a8615a680c85f30fff5e1",
+    "bytes": 13894785,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/work/observe_P2_CAND_MARKET_LIKE_400_0.03125.npz",
+    "sha256": "91f8df11a897bb6a133f5618910dfc6691b09739eaed2a4d16bcb935af12e359",
+    "bytes": 18976339,
+    "role": "archived address observations",
+    "grain": "calculation nodes"
+  },
+  {
+    "path": "research_exports/sdr_rev5_3_replication_closure/validation/D1_alternative_score_by_world.csv",
+    "sha256": "f29dfde47045583c259a36d955320c4631002385a6a0aa350b07fc0299c9abdb",
+    "bytes": 52961,
+    "role": "independent historical weighted index export",
+    "grain": "integrated indices",
+    "rows": 296,
+    "columns": "variant;archetype;tau;policy_id;world_id;control_id;h;T;alternative_Un;alternative_Ue;control_alternative_Un;control_alternative_Ue;delta_alt_Un;delta_alt_Ue;direction",
+    "variant": "4 distinct; B1..P2",
+    "h": "1 distinct; 0.03125..0.03125",
+    "tau": "2 distinct; 100..400",
+    "world_id": "4 distinct; world-000..world-003"
+  },
+  {
+    "path": "major_revision/evidence/v9_physical_services_ps05_demographic_regimes/PS05_V9_ANNUAL.csv",
+    "sha256": "3f4b066f3a96d31566fa59dea310fabea9962fbebc274165c7aac43c5a91e1c1",
+    "bytes": 2361934,
+    "role": "annual V9 archive controls",
+    "grain": "annual snapshots",
+    "rows": 2121,
+    "columns": "t;A;A_pop;Bg;C;Fs;G;H;L_arb;L_sol;P;Ph;Q;R;T;U_elit;U_pop;Birth;Deaths;Food;food_pc;Eavail;Ehouse;Eag;Eg;Eg_requested;ResourceUse;Pext;Pext_requested;qR;eta;Ceff;cm;SVC;TU;Y;Food_per_P;Eavail_per_P;Ehouse_per_P;SVC_per_P;Y_per_P;P_index;R_index;birth_rate;death_rate;growth_rate;death_base;death_food;death_energy;death_conflict;cap_R;cap_Ph;arch;tau;world;policy;archive_index;h;time_axis;run_id",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "h": "2 distinct; 0.015625..0.03125",
+    "tau": "2 distinct; 100..400",
+    "world": "4 distinct; world-000..world-003",
+    "policy": "1 distinct; p000..p000",
+    "t": "101 distinct; 0..100"
+  },
+  {
+    "path": "major_revision/evidence/v9_pf_test_b/b03_diagnostic/V9_PFB_B03_DEMOGRAPHIC_ANNUAL.csv",
+    "sha256": "744065af0d54cad55581ec0f5c067e720463e6c2c39aac74f9514f9b61ede7e5",
+    "bytes": 689678,
+    "role": "B03 historical arms; not matched T100",
+    "grain": "annual/context only",
+    "rows": 1472,
+    "columns": "h;arm;arch;world;year;P;Birth;Deaths;birth_rate;death_rate;net_rate;death_base;death_food;death_energy;death_conflict;fertility_argument;cm_raw;cm;food_pc;Ehouse;Ceff;G;T;Peff;external_population;population_observed_index;consumption_clip_steps;fertility_cap_steps;observed_net_growth_previous_year",
+    "arm": "4 distinct; D00..D11",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "h": "2 distinct; 0.015625..0.03125",
+    "world": "4 distinct; world-000..world-003",
+    "year": "23 distinct; 2000..2022"
+  },
+  {
+    "path": "major_revision/evidence/v9_pf_test_b/b03_diagnostic/V9_PFB_B03_TRAJECTORIES_ANNUAL.csv",
+    "sha256": "56ef4a2e935b4efa7b3ec7e2b8118df529140b0366f66e377c36da211a4c3b4d",
+    "bytes": 3376802,
+    "role": "B03 historical trajectory and interventions",
+    "grain": "annual/context only",
+    "rows": 1472,
+    "columns": "arm;h;year;arch;world;A;A_pop;A_tot;Bg;Ceff;Geff;Teff;Peff;aplha;PK;PA;PW;PU;U;R_frac;qR;Eff_gain;eta;KE;Eg;Enet;Eg_requested;ResourceUse_requested;ResourceUse;Pext_requested;EA;EH;EQ;Etech;Eavail;Eag;Ehouse;ER;Esec;Eneed;Kp;Pext;Efert;Fprod;fEag;ffert;Yld;Lfood;Food;food_pc;food_pc_norm;m;f_stab;YA;YR;Y;kA_priv;Cost_maint;Cost_maint_pop;Cost_sec;Rent;Rent_pop;Div_priv;TaxK;TaxW;wagePool;wagePool_net;Bg_plus;Itot;SEC;SVC;TU;Rent_net;Rent_net_pre_priv;I_priv;I_priv_A;I_priv_H;I_priv_Q;cm;cm_norm;Gap;yyK;yyW;yy_elit;yy_elit_norm;Ineq;Ineq_eff;Lctrl;CollapseRisk;SEC_core;b_cm;d;Birth;Deaths;welfare_flow;elite_flow;C;Fs;G;H;L_arb;L_sol;P;Ph;Q;R;T;U_elit;U_pop;birth_rate;death_rate;net_rate;death_base;death_food;death_energy;death_conflict;fertility_argument;cm_raw;natural_Eg_requested;base_e0;applied_e0;extraction_over_natural;population_observed_index;energy_observed_index;external_private;external_public;external_population;resource_extracted;extra_extraction;R_cap_steps;Ph_cap_steps;consumption_clip_steps;fertility_cap_steps",
+    "arm": "4 distinct; D00..D11",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "h": "2 distinct; 0.015625..0.03125",
+    "world": "4 distinct; world-000..world-003",
+    "year": "23 distinct; 2000..2022"
+  },
+  {
+    "path": "major_revision/evidence/v9_physical_services_ps05r_b0d0_reachability/PS05R_ANNUAL.csv",
+    "sha256": "18e787712afd26b7eb6fdf72a3574bb3087757769c07a7381a26c19ecd58cd5d",
+    "bytes": 11615377,
+    "role": "PS05R different b0/d0",
+    "grain": "annual/context only",
+    "rows": 9393,
+    "columns": "t;A;A_pop;Bg;C;Fs;G;H;L_arb;L_sol;P;Ph;Q;R;T;U_elit;U_pop;Birth;Deaths;Food;food_pc;Eavail;Ehouse;Eg;Eg_requested;Pext;Pext_requested;qR;eta;cm;Ceff;Y;SVC;TU;TaxK;TaxW;Rent_pop;Itot;SEC;B;D;b;d;g;mortality_food;mortality_energy;mortality_conflict;available_per_P;house_per_P;R_ratio;id;index;arch;world;tau;b0;d0;h;stage;policy;parent_run_id;initial_state_hash;cap_R_first;cap_Ph_first;P_floor_first;cm_upper_first;birth_arg_upper_first;ledger_error",
+    "arch": "2 distinct; CAND_COORDINATED_LIKE..CAND_MARKET_LIKE",
+    "h": "2 distinct; 0.015625..0.03125",
+    "tau": "2 distinct; 100.0..400.0",
+    "world": "4 distinct; world-000..world-003",
+    "policy": "1 distinct; p000..p000",
+    "t": "101 distinct; 0..100"
+  },
+  {
+    "path": "major_revision/evidence/v9_1_investment_paradox_attribution/IP01_MECHANISM_TRAJECTORIES.csv",
+    "sha256": "181d5bbcca7cabb75ccef2781736a125fcee48fbd74422468b7c72dc07da5dec",
+    "bytes": 1575638,
+    "role": "IP01 addressed attribution, must not pool with IP02",
+    "grain": "annual/context only",
+    "rows": 1212,
+    "columns": "A;A_pop;Bg;C;Fs;G;H;L_arb;L_sol;P;Ph;Q;R;T;U_elit;U_pop;Y;YA;YR;Food;food_pc;Eg;RenNet;FossilNet;FossilUnchanged;Displaced;Etech;Enet;Eavail;Ehouse;Eag;ER;Esec;EserviceA;ResourceUse;Pext;Ceff;Birth;Deaths;TU;SVC;SEC;Itot;I_priv;Rent;Rent_pop;Div_priv;TaxK;TaxW;wagePool;wagePool_net;Rent_net;I_priv_A;I_priv_H;I_priv_Q;aplha;PW;PA;Eg_requested;eta;qR;xi;YA_ceiling;YA_energy_elasticity;qM_shadow;t;index;arm;mode;b0;d0;shadow;h;world;arch;tau;private;public;parent;tech;energy;block",
+    "tech": "1 distinct; BASE..BASE",
+    "energy": "3 distinct; ADDITION..V0",
+    "arm": "2 distinct; V0..V1",
+    "arch": "1 distinct; CAND_MARKET_LIKE..CAND_MARKET_LIKE",
+    "h": "1 distinct; 0.03125..0.03125",
+    "tau": "2 distinct; 25..400",
+    "world": "1 distinct; world-000..world-000",
+    "t": "101 distinct; 0..100"
+  },
+  {
+    "path": "major_revision/evidence/v9_pf_test_b/b03_diagnostic/V9_PFB_B03_DEMOGRAPHIC_FLOW_AUDIT.md",
+    "sha256": "1492fa20be9148f12d95935107b727f6e697330e3612d66ae7ea4ac6cc8d69c4",
+    "bytes": 3138,
+    "role": "prior demographic experiment",
+    "grain": "report"
+  },
+  {
+    "path": "major_revision/evidence/v9_physical_services_ps05_demographic_regimes/PS05_MECHANISM_DECOMPOSITION.md",
+    "sha256": "a04e01ac09b00a7c784aca13950aead9d33fbf3898ad7462efe702f938e0cc7c",
+    "bytes": 2730,
+    "role": "prior demographic experiment",
+    "grain": "report"
+  },
+  {
+    "path": "major_revision/evidence/v9_physical_services_ps05r_b0d0_reachability/PS05R_FROZEN_PARITY.md",
+    "sha256": "bdde05de3b5251155627daf75af9d10ba48f2c772ee8624af8cd2880cd36318c",
+    "bytes": 1497,
+    "role": "prior demographic experiment",
+    "grain": "report"
+  },
+  {
+    "path": "major_revision/evidence/v9_physical_services_ps05s_birth_channel_feasibility/PS05S_PLATEAU_MECHANISM.md",
+    "sha256": "7c63062c2bab50b714c1c86aa291d7aa50a43e4e454ced39c32f505015f6180f",
+    "bytes": 1468,
+    "role": "prior demographic experiment",
+    "grain": "report"
+  },
+  {
+    "path": "research_exports/sdr_rev5_3_replication_closure/validation/D1_strict_winners_by_world.csv",
+    "sha256": "ad1be71b3492ad75d099b7ef9620dcedd332f01dded70148cc4f920a9ccbdb70",
+    "bytes": 76930,
+    "role": "D1 winner scope",
+    "grain": "addressed endpoints"
+  },
+  {
+    "path": "major_revision/manuscript_revision/SDR_REV5_17_RU_SUPPLEMENT.docx",
+    "sha256": "99c0117816f38f8ca01a33a74d5bd3e6d38bcb9b6f09cbcebca39d5c1cc33c04",
+    "bytes": 5441155,
+    "role": "formal specification",
+    "grain": "document"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_structural_validation/structural.py",
+    "sha256": "5ecdf8507f60568ddb4c5919acecea3a35d08ca6fd8ab34c1c156c546536b3a0",
+    "bytes": 10880,
+    "role": "archive structure and frozen replay checks",
+    "grain": "code"
+  },
+  {
+    "path": "research_exports/sdr_rev5_2_final_diagnostics/scripts/metrics.py",
+    "sha256": "0e1267a7eaa0c5f193670196d05ba6b46b3ea2e8d7c6eba52ae6e75e1b83cc9b",
+    "bytes": 9580,
+    "role": "D1 index calculation",
+    "grain": "code"
+  }
+]

@@ -1,0 +1,189 @@
+[
+  [
+    [
+      "Scenario",
+      "yA (yyA)",
+      "yR (yyR)",
+      "Yld0"
+    ],
+    [
+      "world-000",
+      "0.617",
+      "1.137",
+      "53.776"
+    ],
+    [
+      "world-001",
+      "0.446",
+      "1.064",
+      "27.253"
+    ],
+    [
+      "world-002",
+      "0.250",
+      "0.887",
+      "59.459"
+    ],
+    [
+      "world-003",
+      "0.333",
+      "1.393",
+      "31.196"
+    ]
+  ],
+  [
+    [
+      "Configuration parameter / condition",
+      "A: stylized market-oriented",
+      "B: stylized coordination-oriented"
+    ],
+    [
+      "Tax on private rent",
+      "0.20",
+      "0.796"
+    ],
+    [
+      "Tax on labor income",
+      "0.45",
+      "0.056"
+    ],
+    [
+      "Normalized current expenditure shares: transfers / services / security",
+      "0.2222 : 0.2222 : 0.5556",
+      "0.3695 : 0.5808 : 0.0497"
+    ],
+    [
+      "Governability recovery / decline, year⁻¹",
+      "0.05 / 0.03",
+      "0.065 / 0.022"
+    ],
+    [
+      "Civilian-sector energy share",
+      "0.33",
+      "0.095"
+    ],
+    [
+      "Energy share for food production and fertilizers",
+      "0.22",
+      "0.465"
+    ],
+    [
+      "Energy share for the agricultural sector of model output",
+      "0.33",
+      "0.408"
+    ],
+    [
+      "Upper bound of production multiplier (baseline value)",
+      "1.35 (0.85)",
+      "1.158 (0.870)"
+    ]
+  ],
+  [
+    [
+      "Indicator",
+      "A: stylized market-oriented",
+      "B: stylized coordination-oriented"
+    ],
+    [
+      "Mean without new investment",
+      "37.651",
+      "74.897"
+    ],
+    [
+      "Highest mean across 221 rules",
+      "42.479",
+      "76.183"
+    ],
+    [
+      "Highest minimum across four scenarios",
+      "34.936",
+      "66.334"
+    ]
+  ],
+  [
+    [
+      "Energy regime",
+      "A: population",
+      "B: population",
+      "A: both groups",
+      "B: both groups"
+    ],
+    [
+      "Original (V9/P0)",
+      "182 / 134",
+      "75 / 52",
+      "0 / 0",
+      "0 / 0"
+    ],
+    [
+      "Energy substitution (V9.1)",
+      "205 / 183",
+      "103 / 76",
+      "6 / 0",
+      "0 / 0"
+    ]
+  ],
+  [
+    [
+      "Production function / extraction",
+      "A, 100 years",
+      "A, 400 years",
+      "B, 100 years",
+      "B, 400 years"
+    ],
+    [
+      "P0, original extraction rule",
+      "0 / 0",
+      "8 / 3",
+      "0 / 0",
+      "1 / 0"
+    ],
+    [
+      "P1, Cobb–Douglas",
+      "9 / 3",
+      "13 / 8",
+      "0 / 0",
+      "1 / 0"
+    ],
+    [
+      "P2, nested CES",
+      "10 / 5",
+      "14 / 9",
+      "0 / 0",
+      "1 / 0"
+    ],
+    [
+      "B1, modified extraction rule",
+      "6 / 0",
+      "9 / 5",
+      "1 / 0",
+      "1 / 0"
+    ]
+  ],
+  [
+    [
+      "Private rate (public: 0%)",
+      "P0: start / years to T",
+      "P1: start / years to T",
+      "P2: start / years to T"
+    ],
+    [
+      "10%",
+      "70.750 / 29.250",
+      "60.844 / 39.156",
+      "58.281 / 41.719"
+    ],
+    [
+      "12.5%",
+      "81.094 / 18.906",
+      "66.438 / 33.563",
+      "63.094 / 36.906"
+    ],
+    [
+      "15%",
+      "96.281 / 3.719",
+      "73.219 / 26.781",
+      "68.781 / 31.219"
+    ]
+  ]
+]

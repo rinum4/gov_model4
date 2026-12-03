@@ -1,7 +1,6 @@
-# Препятствия для DOI
+# Remaining deposit issues
 
-1. Требуется утверждённая автором чистая редакция Supplement REV5.7 с проверенными формулами, приложенными рисунками и согласованными ссылками. Имеющийся авторский DOCX содержит результаты исключаемой модели.
-2. Требуется полная карта каждой численной формулировки и ячейки таблиц 1–4, а также точная цепочка регенерации рисунков 1–6 текущего DOCX. В комплекте есть исходные рисунки DOCX и отдельный исполняемый набор численных рисунков. Шесть архивных рендеров побайтово совпали со встроенными изображениями. Осталось подтвердить соответствие свежей регенерации всех рисунков и утверждённых таблиц.
-3. Требуется автономная оркестрация полного структурного B1, двухшаговых эпизодов и исторических проверок нормировок, с фиксацией выходных хешей. Прежние оркестраторы ссылаются на рабочие каталоги, а один шаг не подтверждает полную репликацию.
-4. Условия лицензии подтверждены автором, текст совпадает с сохранённой копией origin/main. Остаётся заполнить авторские метаданные депозита и привязку к статье. DOI отсутствует.
-
+1. Correct the two configuration B entries in Supplement Table S13. See [REV519_AUDIT.md](REV519_AUDIT.md) for literal and frozen values in both languages.
+2. The deposit supports archived-result verification and figure regeneration. Full autonomous reintegration of all historical experiments, including the structural B1 and complete two-step episode studies, remains outside the verified workflow.
+3. The exact historical optimization run that produced profile B remains unrecovered. The evidence establishes the lineage of its literals and the objective in the surviving search implementation.
+4. The DOI and final deposit metadata remain unassigned. The current English manuscript contains a DOI placeholder.

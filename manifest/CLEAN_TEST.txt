@@ -1,4 +1,4 @@
-Candidate SHA256 a6970b09daa46ab949c5fe818083dfcdd36820b8d6f882366bd63fda7624ded4
+Candidate SHA256 85e34d2a359e7343e7ab510c99a38fa3a065adf2fc46c8ffdb1cc316a7ea4002
 Fresh extracted working copy.
 P0 one left step PASS
 P1 one left step PASS
@@ -9,3 +9,24 @@ Archetypes table: (2, 149)
 D1/D2: 33/74; 25/33; 10/74; strict clip 41651466/45260800, P0 10371707/11315200; 3 archived near-boundary changes
 V9.1 matched endpoints: 8840
 Fast subset plus plots PASS; full-claim coverage still under review
+MECHANISMS basis                      tau  mechanism     
+annual left approximation  25   Not applicable     6
+                           50   Not applicable     6
+                           100  D4 (D1)            6
+                                Not applicable     4
+                           200  D4 (D1)            6
+                           400  D4 (D1)           10
+solver nodes               100  D4 (D1)            9
+                                Not applicable     7
+                           400  D4 (D1)           24
+WEIGHTED 44 44 DENOM 120                 min    median       max
+reference                              
+P0         0.038588  0.159235  0.262799
+P_A       -0.015881  0.058203  0.170990
+P_B       -0.008718  0.030588  0.095838
+QB 296 428 79 markers 101 share 0.8212826999842605 range {'min': 0.7258344693927721, 'median': 0.819281753226011, 'max': 0.8803335366562273}
+S13: 148 fields per profile; 282 exact cells, 12 rounded, 2 documented discrepancies per language
+English manuscript Tables 1–6: all numeric cells match the archived values at printed precision
+Figures: all 22 English DOCX image members match the deposited PNGs byte for byte
+Figures: all 22 rendering procedures completed
+DEM-01: 19,448 level comparisons, 17,228 smaller investment increments in B; 44 weighted and 40 standardized pairs; 7,072 component decompositions
