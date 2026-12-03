@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tests": {
+    "no_gain": "PASS",
+    "one_sustained": "PASS",
+    "multiple_relapses": "PASS",
+    "terminal_vs_total": "PASS",
+    "endpoint_only": "PASS",
+    "noncoincident_worlds": "PASS",
+    "strict_zero": "PASS",
+    "near_zero_not_relabelled": "PASS",
+    "zero_initial_left_rule_terminal_flow_excluded": "PASS",
+    "last_exit_can_be_at_T": "PASS"
+  }
+}

@@ -1,0 +1,29 @@
+digraph diagram {
+graph [rankdir=TB,splines=polyline, nodesep=.32, ranksep=.55, pad=.22, bgcolor=white, fontname="DejaVu Sans", fontsize=13, labelloc=t, label="Архитектура запасов и оценочных зависимостей"];
+node [shape=box, style="rounded,filled", fillcolor="#f3f7fa", color="#678194", fontname="DejaVu Sans",fontsize=10, margin=".14,.10"];
+edge [color="#3b5265", fontcolor="#172d40",fontname="DejaVu Sans", fontsize=10, arrowsize=.70];
+Y [label="Совокупный выпуск"];
+r [label="Частная рента"];
+p [label="Частные вложения"];
+A [label="Частные фонды\nA · H · Q"];
+pi [label="Налоги и публичная рента"];
+Bg [label="Бюджетный остаток"];
+g [label="Публичные вложения"];
+Ap [label="Публичный фонд"];
+n [label="Текущая оценка\nнаселения"];
+e [label="Текущая оценка\nвладельцев"];
+Un [label="Интегратор\nоценки населения"];
+Ue [label="Интегратор\nоценки владельцев"];
+Y -> r [label=""];
+r -> p [label=""];
+p -> A [label="",penwidth=1.55];
+Y -> pi [label=""];
+pi -> Bg [label="",penwidth=1.55];
+Bg -> g [label=""];
+g -> Ap [label="",penwidth=1.55];
+r -> e [label=""];
+Y -> n [label=""];
+n -> Un [label="",penwidth=1.55];
+e -> Ue [label="",penwidth=1.55];
+caption [shape=plaintext,fontsize=9,label="Частные вложения распределяются 80 : 10 : 10.\nЖирные стрелки обозначают вклад в изменение запасов\nили накопленных индексов. Остальные связи информационные."];
+}

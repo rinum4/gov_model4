@@ -1,0 +1,1 @@
+variant,arch,tau,policy_id,criterion,terminal_main,terminal_half,ever_main,ever_half,episodes_main,episodes_half,entry_main,entry_half,max_final_contrast_shift,terminal_duration_main,terminal_duration_half,near_endpoint,world_group_sign_changes,quarter_terminal,quarter_ever

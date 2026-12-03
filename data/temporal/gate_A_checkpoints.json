@@ -1,0 +1,62 @@
+[
+  {
+    "arch": "CAND_MARKET_LIKE",
+    "tau": 100,
+    "y50": [
+      4,
+      0
+    ],
+    "y100": [
+      0,
+      0
+    ],
+    "all4_policy_ids": [],
+    "status": "PASS"
+  },
+  {
+    "arch": "CAND_MARKET_LIKE",
+    "tau": 400,
+    "y50": [
+      6,
+      0
+    ],
+    "y100": [
+      8,
+      3
+    ],
+    "all4_policy_ids": [
+      "p052",
+      "p065",
+      "p078"
+    ],
+    "status": "PASS"
+  },
+  {
+    "arch": "CAND_COORDINATED_LIKE",
+    "tau": 100,
+    "y50": [
+      0,
+      0
+    ],
+    "y100": [
+      0,
+      0
+    ],
+    "all4_policy_ids": [],
+    "status": "PASS"
+  },
+  {
+    "arch": "CAND_COORDINATED_LIKE",
+    "tau": 400,
+    "y50": [
+      0,
+      0
+    ],
+    "y100": [
+      1,
+      0
+    ],
+    "all4_policy_ids": [],
+    "status": "PASS"
+  }
+]

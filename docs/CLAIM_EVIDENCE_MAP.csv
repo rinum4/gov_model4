@@ -1,0 +1,13 @@
+claim,source,field_or_filter,script,tolerance,status
+16 states,model/states.csv,row count,scripts/verify_release.py,exact,SUPPORTED
+4 frozen worlds,config/worlds.csv,row count,scripts/verify_release.py,exact,SUPPORTED
+Historical 148 parameters,config/archetypes.csv,149 columns including archetype key, scripts/verify_release.py,exact cardinality,SUPPORTED
+33 strict and 74 mean,data/D1/ and _replay_d1d2/winner_sets_by_block.csv,sum all4 and mean,scripts/generate.py and scripts/verify_release.py,strict-positive,SUPPORTED
+25 of 33 and 10 of 74,data/D1/,8 nonnegative complements and 10 reclassifications,scripts/generate.py and scripts/verify_release.py,exact,SUPPORTED
+92.025 percent saturation,data/D2_raw_masks_or_reproducible_inputs/,raw_gt_upper_count/node_count,scripts/generate.py and scripts/verify_release.py,rounding,SUPPORTED
+91.662 percent P0,data/D2_raw_masks_or_reproducible_inputs/,P0 raw_gt_upper_count/node_count,scripts/generate.py and scripts/verify_release.py,rounding,SUPPORTED
+Three sign changes,data/archival_checks/half_sign_changes.csv,three original records,scripts/verify_release.py,record count only,PARTIAL
+Figures 1 to 6,figures/docx/manuscript/ and visual/,embedded originals with separate numeric render assets,visual/figures/src/plots.py,six archived renders match DOCX image SHA-256; regenerated raster parity pending,PARTIAL
+Tables 1 to 4,config/ and data/structural/,worlds archetypes terminal wins episode durations,article cell-level parity pending,exact pending,PARTIAL
+V9.1 matched endpoints,sources/major_revision/evidence/v9_1_ip02_full_displacement/,index arch tau world policy,scripts/verify_release.py,exact join,PARTIAL
+Other quantitative statements,docs/manuscript_numeric_register.csv,paragraph_id and source_text,paragraph-by-paragraph completion needed,per original method,UNVERIFIED

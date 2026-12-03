@@ -1,0 +1,54 @@
+{
+  "protocol": "EXPLORATORY_REPRODUCIBLE_SCENARIO_ANALYSIS",
+  "legacy_status": "DEVELOPMENT_ONLY",
+  "disposition": "NO_GO_FULL_R1_PRECISION",
+  "engine": "CANONICAL-CANDIDATE/0.2.1",
+  "engine_hash": "ae11ee954d40dfc91b8b963d30cd18753de2bd5dc9cb37387e16b68f236818cd",
+  "python": "3.13.2",
+  "numpy": "2.3.5",
+  "score_inputs_relative_to_evidence": {
+    "mr08/full_0.125.npz": "e7b303e2496017fcec3267d50a6b0b6afa791dac9b5d470a57414f0b6a128ee3",
+    "mr08/full_0.0625.npz": "375a776ee00de9d7662cc83b71b1c6123ac2e60fe8c9f264622b15d790a2a0c4",
+    "mr08/full_0.03125.npz": "65a34007b5127b9bd0969198087040856a22808d9f6a9b34e8fc0645e98979a1",
+    "mr08/refinement_0.015625.npz": "fdcfe36a4fd44d6e63023bda958e5422ae11eb4f8af08f1de9f5555e49d4831d",
+    "mr08/design_lock.json": "54c7d3f0e0f175efb1e60f62593e25c74a98e3e1619d4f110817b7ef1265c599",
+    "mr08/full.manifest.json": "bd2edf3454f2a5d05f450b763b4078538369eb595a140b0d3f5d7094abe2ad97",
+    "mr08/refinement.manifest.json": "4efcfa40504b699b348c240ad1874e7b7ec463fec18d19f98072ec937b6694bd",
+    "mr09/manifest.json": "8848179ad0d2400d3c8de25890b5709ba6f0608621848bd2b002d26549c32449",
+    "mr09/numerical.json": "358675bd6b9d66c19b686768ea084afe52c101aafafbf596612fe8c4621b3a27"
+  },
+  "implementation_relative_to_major_revision": {
+    "runner/mr08_pilot.py": "4c8e36a34efca5252ade73f48e3a46176ee64398b36a986b731bc1763393beb1",
+    "runner/mr08_batch.py": "7c3b55dc88b211217d4558b5ff747222b03ae399804172bc5107b58fb18b90c3",
+    "runner/reserve.py": "684da8f01360416a70799bfc88e8d3fa94d3f5f281f56ce759c1d119efa20db7",
+    "runner/canonical.py": "9ee9e058ceea8de6678a297ee9f01aea44384d1f39a7c5ad14b2f5adb085ecd8",
+    "runner/paired.py": "f54eddeb9aa241e692f99c5c9d62da0a570c5d2ed266da2a5c278ef379f6615f",
+    "runner/model.py": "fbfe2d1dce2bc4f57038ae1ea3fd6fabcfda9c2f729a8af64c0fb98ffcfd47d2",
+    "measurement/family.py": "3f1b62cee481903c4709ba01ee77ac14f835179e9a8f3daa995544d4146ded66",
+    "measurement/scorers.py": "13a775886e0a16bbd49d0c97bd76239f7b88784881b70c73039a866e21ba6e20",
+    "runner/v82r.py": "f3fe4e57a5749da463452ba5577fca9016b767738d9ce0a924d8eaad50bf6b40"
+  },
+  "worlds": [
+    "world-000",
+    "world-001",
+    "world-002",
+    "world-003"
+  ],
+  "tau_primary": 100,
+  "discount": 0,
+  "horizon": 100,
+  "full_steps": [
+    0.125,
+    0.0625,
+    0.03125
+  ],
+  "fine_step": 0.015625,
+  "full_runs_per_step": 8840,
+  "fine_runs": 328,
+  "fine_reused_scores": 174,
+  "fine_new_scores": 154,
+  "outputs": {
+    "runs.csv": "30cb9785404213f785edcd5ab61a312b5d99a88ea1a941564f5511e1b7b17243",
+    "tables.json": "7c552c5ca5b1a3dbb01c59f50be05f7e56a2ae24022ee1377a21d2170f3e6ac4"
+  }
+}

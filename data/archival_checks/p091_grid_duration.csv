@@ -1,0 +1,3 @@
+policy_id,h,entry_left,entry_right,duration_years,elapsed_steps,min_terminal_margin,min_within_episode_margin,terminal,sustained_ge1
+p091,0.03125,99.6875,99.71875,0.28125,9,0.01813254559145605,0.0007645543254284348,True,False
+p091,0.015625,99.703125,99.71875,0.28125,18,0.01760618643145051,0.00024032631552017847,True,False

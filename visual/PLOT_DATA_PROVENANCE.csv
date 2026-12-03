@@ -1,0 +1,13 @@
+figure,input,key,nodes,h,transform,display
+BOT_A_tau100,BOT_A_tau100.csv,V0:2dd3a49602c4664d58b374dc65f226fd1b3f32914418cffd5508e3eea007095e,3201,0.03125,identity; Delta_U relative to matching archived control,all nodes; path simplification disabled
+BOT_A_tau100,BOT_A_tau100.csv,V0:e1f0693dafc9bb1561ee33381eb2c2cf555bec33c089f167ab1819f697097b54,3201,0.03125,identity; Delta_U relative to matching archived control,all nodes; path simplification disabled
+BOT_A_tau100,BOT_A_tau100.csv,V0:f7f04f0b0baa34491add49ff5d2f67b2398dedea47975691bc3780cf64ce322d,3201,0.03125,identity; Delta_U relative to matching archived control,all nodes; path simplification disabled
+BOT_B_tau400,BOT_B_tau400.csv,V0:7294b998093ca35f6b97344db753eb4cb7f967ab2ffb6756eb4c0d642c65e013,3201,0.03125,identity; Delta_U relative to matching archived control,all nodes; path simplification disabled
+BOT_B_tau400,BOT_B_tau400.csv,V0:fe2fea4e883dc5832d7fc6616ac500a524d12b8d8c42ce76da78d31de535e00d,3201,0.03125,identity; Delta_U relative to matching archived control,all nodes; path simplification disabled
+BOT_B_tau400,BOT_B_tau400.csv,V0:01b581cc412978c830ee4c3759773daa50708a81e2e0a860338433b364bf3acc,3201,0.03125,identity; Delta_U relative to matching archived control,all nodes; path simplification disabled
+BOT_C_displacement_tau25,BOT_C_displacement_tau25.csv,V0:7f56407e5a80e2384c130e8b90a9d701419cf182d0ab04870716fd1313c00d41,3201,0.03125,identity; Delta_U relative to matching archived control,all nodes; path simplification disabled
+BOT_C_displacement_tau25,BOT_C_displacement_tau25.csv,DISPLACEMENT:7f56407e5a80e2384c130e8b90a9d701419cf182d0ab04870716fd1313c00d41,3201,0.03125,identity; Delta_U relative to matching archived control,all nodes; path simplification disabled
+pareto_tau100_rev54,pareto_p0_tau100_world.csv,"archetype,world_id,policy_id",1768,0.03125,"four-world average, strict dominance and p000 contrast",221 points per package
+test_a_episode_timeline,all_intervals.csv; all_episode_metrics.csv; event_nodes_*.npz,"variant,policy_id,interval",3201,0.03125,edge detection on joint_all4; endpoint marks on 100,all positive intervals; B1 p091 = 9 grid intervals
+extraction_rule_joint_comparison,"event_nodes_{P0,B1}_*.npz; extraction_full_grid_summary.csv","variant,arch,tau,criterion,time",3201,0.03125,"sum of joint flags over policies; checks at 25,50,75,100",left grid; steps post
+guard_frequency_all14,guard_global_summary.csv; D2_raw_clip_global_check.json,guard,45260800,0.03125,strict D2 raw clip separately from 13 K2 predicates,separate scales; nine zero K2 predicates

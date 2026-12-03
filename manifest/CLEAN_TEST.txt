@@ -1,0 +1,11 @@
+Candidate SHA256 a6970b09daa46ab949c5fe818083dfcdd36820b8d6f882366bd63fda7624ded4
+Fresh extracted working copy.
+P0 one left step PASS
+P1 one left step PASS
+P2 one left step PASS
+B1 one left step PASS
+V9.1 one left step PASS
+Archetypes table: (2, 149)
+D1/D2: 33/74; 25/33; 10/74; strict clip 41651466/45260800, P0 10371707/11315200; 3 archived near-boundary changes
+V9.1 matched endpoints: 8840
+Fast subset plus plots PASS; full-claim coverage still under review

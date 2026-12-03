@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "runs": 3536,
+  "comparisons": 14144,
+  "max_abs_fsum": 5.115907697472721e-13,
+  "max_relative_fsum": 4.272161259393813e-12,
+  "max_abs_canonical": 0
+}

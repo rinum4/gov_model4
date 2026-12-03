@@ -1,0 +1,1107 @@
+[
+  {
+    "policy_id": "p000",
+    "theta_p": 0.0,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p001",
+    "theta_p": 0.0,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p002",
+    "theta_p": 0.0,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p003",
+    "theta_p": 0.0,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p004",
+    "theta_p": 0.0,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p005",
+    "theta_p": 0.0,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p006",
+    "theta_p": 0.0,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p007",
+    "theta_p": 0.0,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p008",
+    "theta_p": 0.0,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p009",
+    "theta_p": 0.0,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p010",
+    "theta_p": 0.0,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p011",
+    "theta_p": 0.0,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p012",
+    "theta_p": 0.0,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p013",
+    "theta_p": 0.025,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p014",
+    "theta_p": 0.025,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p015",
+    "theta_p": 0.025,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p016",
+    "theta_p": 0.025,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p017",
+    "theta_p": 0.025,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p018",
+    "theta_p": 0.025,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p019",
+    "theta_p": 0.025,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p020",
+    "theta_p": 0.025,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p021",
+    "theta_p": 0.025,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p022",
+    "theta_p": 0.025,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p023",
+    "theta_p": 0.025,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p024",
+    "theta_p": 0.025,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p025",
+    "theta_p": 0.025,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p026",
+    "theta_p": 0.05,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p027",
+    "theta_p": 0.05,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p028",
+    "theta_p": 0.05,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p029",
+    "theta_p": 0.05,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p030",
+    "theta_p": 0.05,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p031",
+    "theta_p": 0.05,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p032",
+    "theta_p": 0.05,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p033",
+    "theta_p": 0.05,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p034",
+    "theta_p": 0.05,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p035",
+    "theta_p": 0.05,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p036",
+    "theta_p": 0.05,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p037",
+    "theta_p": 0.05,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p038",
+    "theta_p": 0.05,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p039",
+    "theta_p": 0.075,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p040",
+    "theta_p": 0.075,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p041",
+    "theta_p": 0.075,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p042",
+    "theta_p": 0.075,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p043",
+    "theta_p": 0.075,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p044",
+    "theta_p": 0.075,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p045",
+    "theta_p": 0.075,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p046",
+    "theta_p": 0.075,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p047",
+    "theta_p": 0.075,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p048",
+    "theta_p": 0.075,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p049",
+    "theta_p": 0.075,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p050",
+    "theta_p": 0.075,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p051",
+    "theta_p": 0.075,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p052",
+    "theta_p": 0.1,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p053",
+    "theta_p": 0.1,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p054",
+    "theta_p": 0.1,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p055",
+    "theta_p": 0.1,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p056",
+    "theta_p": 0.1,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p057",
+    "theta_p": 0.1,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p058",
+    "theta_p": 0.1,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p059",
+    "theta_p": 0.1,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p060",
+    "theta_p": 0.1,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p061",
+    "theta_p": 0.1,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p062",
+    "theta_p": 0.1,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p063",
+    "theta_p": 0.1,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p064",
+    "theta_p": 0.1,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p065",
+    "theta_p": 0.125,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p066",
+    "theta_p": 0.125,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p067",
+    "theta_p": 0.125,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p068",
+    "theta_p": 0.125,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p069",
+    "theta_p": 0.125,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p070",
+    "theta_p": 0.125,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p071",
+    "theta_p": 0.125,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p072",
+    "theta_p": 0.125,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p073",
+    "theta_p": 0.125,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p074",
+    "theta_p": 0.125,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p075",
+    "theta_p": 0.125,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p076",
+    "theta_p": 0.125,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p077",
+    "theta_p": 0.125,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p078",
+    "theta_p": 0.15,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p079",
+    "theta_p": 0.15,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p080",
+    "theta_p": 0.15,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p081",
+    "theta_p": 0.15,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p082",
+    "theta_p": 0.15,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p083",
+    "theta_p": 0.15,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p084",
+    "theta_p": 0.15,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p085",
+    "theta_p": 0.15,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p086",
+    "theta_p": 0.15,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p087",
+    "theta_p": 0.15,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p088",
+    "theta_p": 0.15,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p089",
+    "theta_p": 0.15,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p090",
+    "theta_p": 0.15,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p091",
+    "theta_p": 0.175,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p092",
+    "theta_p": 0.175,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p093",
+    "theta_p": 0.175,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p094",
+    "theta_p": 0.175,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p095",
+    "theta_p": 0.175,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p096",
+    "theta_p": 0.175,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p097",
+    "theta_p": 0.175,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p098",
+    "theta_p": 0.175,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p099",
+    "theta_p": 0.175,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p100",
+    "theta_p": 0.175,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p101",
+    "theta_p": 0.175,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p102",
+    "theta_p": 0.175,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p103",
+    "theta_p": 0.175,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p104",
+    "theta_p": 0.2,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p105",
+    "theta_p": 0.2,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p106",
+    "theta_p": 0.2,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p107",
+    "theta_p": 0.2,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p108",
+    "theta_p": 0.2,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p109",
+    "theta_p": 0.2,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p110",
+    "theta_p": 0.2,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p111",
+    "theta_p": 0.2,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p112",
+    "theta_p": 0.2,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p113",
+    "theta_p": 0.2,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p114",
+    "theta_p": 0.2,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p115",
+    "theta_p": 0.2,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p116",
+    "theta_p": 0.2,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p117",
+    "theta_p": 0.225,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p118",
+    "theta_p": 0.225,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p119",
+    "theta_p": 0.225,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p120",
+    "theta_p": 0.225,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p121",
+    "theta_p": 0.225,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p122",
+    "theta_p": 0.225,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p123",
+    "theta_p": 0.225,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p124",
+    "theta_p": 0.225,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p125",
+    "theta_p": 0.225,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p126",
+    "theta_p": 0.225,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p127",
+    "theta_p": 0.225,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p128",
+    "theta_p": 0.225,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p129",
+    "theta_p": 0.225,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p130",
+    "theta_p": 0.25,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p131",
+    "theta_p": 0.25,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p132",
+    "theta_p": 0.25,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p133",
+    "theta_p": 0.25,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p134",
+    "theta_p": 0.25,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p135",
+    "theta_p": 0.25,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p136",
+    "theta_p": 0.25,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p137",
+    "theta_p": 0.25,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p138",
+    "theta_p": 0.25,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p139",
+    "theta_p": 0.25,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p140",
+    "theta_p": 0.25,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p141",
+    "theta_p": 0.25,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p142",
+    "theta_p": 0.25,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p143",
+    "theta_p": 0.275,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p144",
+    "theta_p": 0.275,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p145",
+    "theta_p": 0.275,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p146",
+    "theta_p": 0.275,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p147",
+    "theta_p": 0.275,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p148",
+    "theta_p": 0.275,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p149",
+    "theta_p": 0.275,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p150",
+    "theta_p": 0.275,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p151",
+    "theta_p": 0.275,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p152",
+    "theta_p": 0.275,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p153",
+    "theta_p": 0.275,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p154",
+    "theta_p": 0.275,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p155",
+    "theta_p": 0.275,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p156",
+    "theta_p": 0.3,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p157",
+    "theta_p": 0.3,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p158",
+    "theta_p": 0.3,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p159",
+    "theta_p": 0.3,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p160",
+    "theta_p": 0.3,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p161",
+    "theta_p": 0.3,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p162",
+    "theta_p": 0.3,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p163",
+    "theta_p": 0.3,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p164",
+    "theta_p": 0.3,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p165",
+    "theta_p": 0.3,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p166",
+    "theta_p": 0.3,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p167",
+    "theta_p": 0.3,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p168",
+    "theta_p": 0.3,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p169",
+    "theta_p": 0.325,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p170",
+    "theta_p": 0.325,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p171",
+    "theta_p": 0.325,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p172",
+    "theta_p": 0.325,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p173",
+    "theta_p": 0.325,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p174",
+    "theta_p": 0.325,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p175",
+    "theta_p": 0.325,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p176",
+    "theta_p": 0.325,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p177",
+    "theta_p": 0.325,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p178",
+    "theta_p": 0.325,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p179",
+    "theta_p": 0.325,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p180",
+    "theta_p": 0.325,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p181",
+    "theta_p": 0.325,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p182",
+    "theta_p": 0.35,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p183",
+    "theta_p": 0.35,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p184",
+    "theta_p": 0.35,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p185",
+    "theta_p": 0.35,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p186",
+    "theta_p": 0.35,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p187",
+    "theta_p": 0.35,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p188",
+    "theta_p": 0.35,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p189",
+    "theta_p": 0.35,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p190",
+    "theta_p": 0.35,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p191",
+    "theta_p": 0.35,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p192",
+    "theta_p": 0.35,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p193",
+    "theta_p": 0.35,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p194",
+    "theta_p": 0.35,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p195",
+    "theta_p": 0.375,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p196",
+    "theta_p": 0.375,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p197",
+    "theta_p": 0.375,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p198",
+    "theta_p": 0.375,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p199",
+    "theta_p": 0.375,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p200",
+    "theta_p": 0.375,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p201",
+    "theta_p": 0.375,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p202",
+    "theta_p": 0.375,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p203",
+    "theta_p": 0.375,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p204",
+    "theta_p": 0.375,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p205",
+    "theta_p": 0.375,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p206",
+    "theta_p": 0.375,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p207",
+    "theta_p": 0.375,
+    "s_g": 0.3
+  },
+  {
+    "policy_id": "p208",
+    "theta_p": 0.4,
+    "s_g": 0.0
+  },
+  {
+    "policy_id": "p209",
+    "theta_p": 0.4,
+    "s_g": 0.025
+  },
+  {
+    "policy_id": "p210",
+    "theta_p": 0.4,
+    "s_g": 0.05
+  },
+  {
+    "policy_id": "p211",
+    "theta_p": 0.4,
+    "s_g": 0.075
+  },
+  {
+    "policy_id": "p212",
+    "theta_p": 0.4,
+    "s_g": 0.1
+  },
+  {
+    "policy_id": "p213",
+    "theta_p": 0.4,
+    "s_g": 0.125
+  },
+  {
+    "policy_id": "p214",
+    "theta_p": 0.4,
+    "s_g": 0.15
+  },
+  {
+    "policy_id": "p215",
+    "theta_p": 0.4,
+    "s_g": 0.175
+  },
+  {
+    "policy_id": "p216",
+    "theta_p": 0.4,
+    "s_g": 0.2
+  },
+  {
+    "policy_id": "p217",
+    "theta_p": 0.4,
+    "s_g": 0.225
+  },
+  {
+    "policy_id": "p218",
+    "theta_p": 0.4,
+    "s_g": 0.25
+  },
+  {
+    "policy_id": "p219",
+    "theta_p": 0.4,
+    "s_g": 0.275
+  },
+  {
+    "policy_id": "p220",
+    "theta_p": 0.4,
+    "s_g": 0.3
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "stage": "half",
+  "status": "PASS",
+  "blocks": [
+    {
+      "arch": "CAND_MARKET_LIKE",
+      "tau": 100,
+      "trajectories": 884,
+      "h": 0.015625,
+      "nodes": 6401,
+      "state_flow_composition_residual": 0.0,
+      "trace_sha256": "b22a937efdb85a07a9c5ca8cfed2c34a20911a40883fdad395a25d8972fb54f0"
+    },
+    {
+      "arch": "CAND_MARKET_LIKE",
+      "tau": 400,
+      "trajectories": 884,
+      "h": 0.015625,
+      "nodes": 6401,
+      "state_flow_composition_residual": 0.0,
+      "trace_sha256": "1db318de49585255aaa0a7b34623d5d3b69718c76b8da250f55ccbcb968733b6"
+    },
+    {
+      "arch": "CAND_COORDINATED_LIKE",
+      "tau": 100,
+      "trajectories": 884,
+      "h": 0.015625,
+      "nodes": 6401,
+      "state_flow_composition_residual": 0.0,
+      "trace_sha256": "e366d6e9611bcdcd2b73d28e22b452ccc8eac8a1022af414dad3ec11f6534ec7"
+    },
+    {
+      "arch": "CAND_COORDINATED_LIKE",
+      "tau": 400,
+      "trajectories": 884,
+      "h": 0.015625,
+      "nodes": 6401,
+      "state_flow_composition_residual": 0.0,
+      "trace_sha256": "102bec46bc8c6cb33ee98afe7205a0008bf1bb920a74113a62cdbf261594e523"
+    }
+  ]
+}

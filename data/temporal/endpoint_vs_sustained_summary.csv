@@ -1,0 +1,9 @@
+arch,tau,metric,denominator,ever,transient,at_100,ge_1,at_100_but_lt_1,ge_5,at_100_but_lt_5,ge_10,at_100_but_lt_10,ge_25,at_100_but_lt_25
+CAND_MARKET_LIKE,100,joint_mean,220,7,7,0,0,0,0,0,0,0,0,0
+CAND_MARKET_LIKE,100,joint_all4,220,0,0,0,0,0,0,0,0,0,0,0
+CAND_MARKET_LIKE,400,joint_mean,220,9,1,8,8,0,8,0,8,0,7,1
+CAND_MARKET_LIKE,400,joint_all4,220,6,3,3,3,0,2,1,2,1,1,2
+CAND_COORDINATED_LIKE,100,joint_mean,220,0,0,0,0,0,0,0,0,0,0,0
+CAND_COORDINATED_LIKE,100,joint_all4,220,0,0,0,0,0,0,0,0,0,0,0
+CAND_COORDINATED_LIKE,400,joint_mean,220,1,0,1,1,0,0,1,0,1,0,1
+CAND_COORDINATED_LIKE,400,joint_all4,220,0,0,0,0,0,0,0,0,0,0,0

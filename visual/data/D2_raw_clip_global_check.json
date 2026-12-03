@@ -1,0 +1,15 @@
+{
+  "node_count": 45260800,
+  "raw_gt_upper_count": 41651466,
+  "raw_equal_upper_count": 0,
+  "postclip_at_upper_count": 41651466,
+  "raw_below_upper_count": 3609334,
+  "P0": {
+    "node_count": 11315200,
+    "raw_gt_upper_count": 10371707,
+    "raw_equal_upper_count": 0,
+    "postclip_at_upper_count": 10371707,
+    "raw_below_upper_count": 943493
+  },
+  "strict_fraction": 0.9202547458286199
+}

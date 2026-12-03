@@ -1,0 +1,17 @@
+variant,arch,tau,trajectories,state_count,W0_components,new_replay,previous_observer_report,frozen_state_to_W0_exact,historical_archive_check,terminal_C_T_G_boundary,status
+P0,CAND_MARKET_LIKE,100,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P0,CAND_MARKET_LIKE,400,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P0,CAND_COORDINATED_LIKE,100,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P0,CAND_COORDINATED_LIKE,400,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P1,CAND_MARKET_LIKE,100,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P1,CAND_MARKET_LIKE,400,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P1,CAND_COORDINATED_LIKE,100,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P1,CAND_COORDINATED_LIKE,400,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P2,CAND_MARKET_LIKE,100,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P2,CAND_MARKET_LIKE,400,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P2,CAND_COORDINATED_LIKE,100,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+P2,CAND_COORDINATED_LIKE,400,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,HISTORICAL_EXACT_AND_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+B1,CAND_MARKET_LIKE,100,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,B1_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+B1,CAND_MARKET_LIKE,400,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,B1_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+B1,CAND_COORDINATED_LIKE,100,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,B1_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL
+B1,CAND_COORDINATED_LIKE,400,884,16,2,False,np.array_equal(end) and np.array_equal(w0),True,B1_PRIOR_OBSERVER_EXACT,False,PASS_ARCHIVAL

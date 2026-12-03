@@ -1,0 +1,85 @@
+{
+  "BOT_A_tau100": [
+    {
+      "run_id": "V0:2dd3a49602c4664d58b374dc65f226fd1b3f32914418cffd5508e3eea007095e",
+      "first_zero_R": null,
+      "end_R": 8.744901533816858,
+      "first_positive_local_e": null
+    },
+    {
+      "run_id": "V0:e1f0693dafc9bb1561ee33381eb2c2cf555bec33c089f167ab1819f697097b54",
+      "first_zero_R": null,
+      "end_R": 7.4693529137836565,
+      "first_positive_local_e": 0.03125
+    },
+    {
+      "run_id": "V0:f7f04f0b0baa34491add49ff5d2f67b2398dedea47975691bc3780cf64ce322d",
+      "first_zero_R": null,
+      "end_R": 8.31755340233716,
+      "first_positive_local_e": 30.78125
+    }
+  ],
+  "BOT_B_tau400": [
+    {
+      "run_id": "V0:7294b998093ca35f6b97344db753eb4cb7f967ab2ffb6756eb4c0d642c65e013",
+      "first_zero_R": null,
+      "end_R": 82.49666100735776,
+      "first_positive_local_e": null
+    },
+    {
+      "run_id": "V0:fe2fea4e883dc5832d7fc6616ac500a524d12b8d8c42ce76da78d31de535e00d",
+      "first_zero_R": null,
+      "end_R": 80.95687933351715,
+      "first_positive_local_e": 34.59375
+    },
+    {
+      "run_id": "V0:01b581cc412978c830ee4c3759773daa50708a81e2e0a860338433b364bf3acc",
+      "first_zero_R": null,
+      "end_R": 80.62673629086257,
+      "first_positive_local_e": 38.625
+    }
+  ],
+  "BOT_C_displacement_tau25": [
+    {
+      "run_id": "V0:7f56407e5a80e2384c130e8b90a9d701419cf182d0ab04870716fd1313c00d41",
+      "first_zero_R": 58.75,
+      "end_R": 0.0,
+      "first_positive_local_e": null
+    },
+    {
+      "run_id": "DISPLACEMENT:7f56407e5a80e2384c130e8b90a9d701419cf182d0ab04870716fd1313c00d41",
+      "first_zero_R": null,
+      "end_R": 1.7659729867585197,
+      "first_positive_local_e": 0.09375
+    }
+  ],
+  "pareto": {
+    "policies": [
+      221,
+      221
+    ],
+    "front": [
+      19,
+      13
+    ],
+    "strict_mean_joint": [
+      0,
+      0
+    ]
+  },
+  "m_clip": {
+    "node_count": 45260800,
+    "raw_gt_upper_count": 41651466,
+    "raw_equal_upper_count": 0,
+    "postclip_at_upper_count": 41651466,
+    "raw_below_upper_count": 3609334,
+    "P0": {
+      "node_count": 11315200,
+      "raw_gt_upper_count": 10371707,
+      "raw_equal_upper_count": 0,
+      "postclip_at_upper_count": 10371707,
+      "raw_below_upper_count": 943493
+    },
+    "strict_fraction": 0.9202547458286199
+  }
+}

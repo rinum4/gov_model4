@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "synthetic": [
+    "never",
+    "all",
+    "phase boundary",
+    "singleton",
+    "four inequivalent worlds",
+    "contact without projection",
+    "negative budget gate",
+    "request equal to cap"
+  ],
+  "event_window_rows": 68544,
+  "full_rows": 198016,
+  "world_rows": 792064,
+  "nodes_per_phase": 800,
+  "trajectory_nodes": 45260800,
+  "clean_reconstruction": true,
+  "orders": [
+    "full > resource",
+    "resource > full"
+  ],
+  "full_sha256": "a5d41671a492a487fce07bfda1755e6fe9c5dd94197a3e2be6c23ce613c9f287",
+  "resource_sha256": "89fc25853da6a4655e163d20f914e2abcdda02c9629f4bff712413fdffbaaad0"
+}

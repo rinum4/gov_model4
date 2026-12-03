@@ -1,0 +1,46 @@
+{
+  "status": "DISTRIBUTIONAL_CONFLICT_ROBUST_TO_DISPLACEMENT_WITH_RESOURCE_CONDITIONAL_JOINT_WINS",
+  "workdir": "major_revision/evidence/v9_1_investment_paradox_attribution",
+  "commands": [
+    "python -B run.py",
+    "python -B analyze.py",
+    "python -B attribution.py"
+  ],
+  "engine": "ae11ee954d40dfc91b8b963d30cd18753de2bd5dc9cb37387e16b68f236818cd",
+  "inputs": {
+    "external/V91_IP01_INVESTMENT_PARADOX_ATTRIBUTION_CODEX_PROMPT.md": "5bd456a997b07cff33d0ee5e4d2577bd51a4d8034f894cce47b9673fd073f991",
+    "_archive/python_versions/noocracy_regime_model_python55.py": "a548d03bb75214bf00f3f0f7af006b17017ddd83837896c90cf83a83d0443f0b",
+    "major_revision/runner/canonical.py": "9ee9e058ceea8de6678a297ee9f01aea44384d1f39a7c5ad14b2f5adb085ecd8",
+    "major_revision/runner/reserve.py": "684da8f01360416a70799bfc88e8d3fa94d3f5f281f56ce759c1d119efa20db7",
+    "major_revision/runner/mr08_batch.py": "7c3b55dc88b211217d4558b5ff747222b03ae399804172bc5107b58fb18b90c3",
+    "major_revision/manuscript_revision/V9_PARETO_PRACTICAL_SIGNIFICANCE.md": "797aa32c1e42469b5713d03e453f351c6ffd066204352d6c7af1bbc36d4926f7",
+    "major_revision/manuscript_revision/V9_AM_INTERVENTION_PROTOCOL.md": "c3a3e3dd3ec0b2cf231acb7a3963fe3cfe9a7f188dd902beedd0afbc27eb5c14",
+    "major_revision/evidence/mr08/full.manifest.json": "bd2edf3454f2a5d05f450b763b4078538369eb595a140b0d3f5d7094abe2ad97",
+    "major_revision/evidence/mr08/full_0.03125.npz": "65a34007b5127b9bd0969198087040856a22808d9f6a9b34e8fc0645e98979a1",
+    "major_revision/evidence/v9_am/full.npz": "0e6997d7aa703e7c377889eb1647dec02b51bd865e1fb9472988828bc7f8dac6",
+    "major_revision/evidence/v9_am/manifest.json": "d175ca8cb8f5317a19a87460d312b228102cfe0a1e3dd2ea72a7509b0ba0e08d",
+    "major_revision/evidence/v9_1_hv3_fossil_capacity_vs_access/HV3_MANIFEST.json": "7b2461835bf84402f9b2c34a7c6c15d84963987df84f99348270c05fdcf13e6f",
+    "major_revision/evidence/v9_1_energy_transition_investment_paradoxes/V91_EP_MANIFEST.json": "1947463e354fc3c4b21c589838e528e145c146732522dbf786bb456d7c835ce9",
+    "major_revision/evidence/v9_1_energy_transition_investment_paradoxes/run.py": "3012d91f363eb10f937762bd2431ecc9ebbf6583f16b12b783636eee333fa7a7",
+    "major_revision/evidence/v8_2_r_pareto/cells.csv": "8ebc55b8e6f412176623652c9a9f15988255c7b7338de64583d7b2be61ed8a38"
+  },
+  "outputs": {
+    "analyze.py": "cefcd848c9364945c4f897fa656943c47b5557e0fc21bc5ba2dbb193aff11e7a",
+    "attribution.py": "42d9949e9494e334035ed7267197db40390d1adaaa90973024c3ae7dab23f10b",
+    "IP01_ARCHETYPE_CONTRASTS.csv": "b1d1e2ac36bef6902584ba65204af48cf9f48504b0017332babe36733c2889f3",
+    "IP01_ENDPOINTS.csv": "87fe05cd00ff46dbca748cc3721ce07f1cbad87d6fa3ef70a7d4eec823e18b91",
+    "IP01_FINAL_DISPOSITION.md": "c6199549e7a1dd457261ad2310fee675010e7bbbb3856f4988cf41cc4d22e34f",
+    "IP01_FIXED_POLICY_ENERGY_CONTRASTS.csv": "db3138d6d1efbb33526f53bcb48882ee1cef33bd42ace3f028af431cb2f1d95f",
+    "IP01_LOCAL_PARETO.csv": "7a66fddc24dcc03d89d581a357c5a3103c7303486ca84fee36084837e7849bc7",
+    "IP01_MECHANISM_ATTRIBUTION.md": "b7a8f8a14d167b51c1cb5f4d01317b793af0159352b98983fccf4875f1381d72",
+    "IP01_MECHANISM_TRAJECTORIES.csv": "181d5bbcca7cabb75ccef2781736a125fcee48fbd74422468b7c72dc07da5dec",
+    "IP01_PAIRWISE_POLICY_RESULTS.csv": "1c42b3e577bbbbf27fe4327a159cded132fbf0b3f3f4bb8500df4284a0c8dfbb",
+    "IP01_PARETO_JACCARD.csv": "8ad3b0a64398d9624672d91a1193c613a8a01746f571e6ca0ddb679cf632c116",
+    "IP01_PARITY_AND_ACCOUNTING.md": "331022f600c22abde2c9f5a62e71a92985952d2131d1b4ac2159e50b20acf31f",
+    "IP01_PHYSICAL_COSTS.csv": "011e80455bc669e1a47ce981aa95fd484119665a5539b872e9b770b000cd20aa",
+    "IP01_PROTOCOL_FREEZE.json": "344360f1bfffe7049e16fb4797282df47dbf38cf149ae61f4d451f74dfbcc4fb",
+    "IP01_R1_R4_TRANSFER_MATRIX.md": "356bc92f391c9011c3f04266ff5e866099d4644dbe0cdb3e36fe4045f3c49e04",
+    "IP01_R3_ORIGINAL_TECH.csv": "888a86c0ebdf08348fc0005da104cee1a8cb0faa549e1771b9f3f9c575dfb0af",
+    "run.py": "26d64731bbf1a73347ed269d4f236fba22597ac10c7a3ba2f692bcc7ed696cbd"
+  }
+}

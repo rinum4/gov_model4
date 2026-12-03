@@ -1,0 +1,70 @@
+function,line,expression,nature
+aux,271,"clamp(s.C, 0.0, 1.0)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,272,"clamp(s.G, 0.0, 1.0)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,273,"clamp(s.T, 0.0, 1.0)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,274,"max(p.eps, s.P)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,282,"safe_div(A_tot, A_tot + p.A12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,283,"safe_div(s.H, s.H + p.H12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,284,"safe_div(s.Q, s.Q + p.Q12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,294,"max(0.0, s.P - PK - PW - PA)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,295,"safe_div(PU, max(s.P, p.eps), p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,295,"max(s.P, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,298,"max(0.0, safe_div(s.R, p.R0, p.eps))",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,298,"safe_div(s.R, p.R0, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,302,"safe_div(A_tot, A_tot + p.A12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,303,"safe_div(s.H, s.H + p.H12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,304,"safe_div(s.Q, s.Q + p.Q12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,306,"max(1.0 + 1e-06, p.eta_min + (p.eta0 - p.eta_min) * qR ** p.beta * (1.0 + p.s_eta * Eff_gain))",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,318,"max(0.0, Enet - Etech)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,328,"safe_div(s.Ph, s.Ph + p.P12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,330,"min(p.kappaE * Efert, p.kappaP * Pext)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,331,"safe_div(Eag, Eag + p.Eag12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,332,"safe_div(Fprod, Fprod + p.F12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,334,"max(0.0, s.L_arb - s.L_sol - p.L_other)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,337,"safe_div(food_pc, p.food_pc0, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,343,"clamp(p.m0 + p.muU * U, p.mmin, p.mmax)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,351,"safe_div(Teff, Teff + p.T12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,352,"safe_div(Geff, Geff + p.G12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,355,"safe_div(Ehouse, Ehouse + p.EH12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,356,"safe_div(Lfood, Lfood + p.L12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,356,"safe_div(ER, ER + p.ER12, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,364,"safe_div(s.A, A_tot, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,367,"max(0.0, aplha * Y * kA_priv - Cost_maint - Cost_sec)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,368,"max(0.0, aplha * Y * (1.0 - kA_priv) - Cost_maint_pop)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,370,"max(0.0, p.gamma_priv * Rent)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,374,"max(0.0, wagePool - TaxW)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,375,"max(0.0, s.Bg)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,384,"max(0.0, Rent_net_pre_priv)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,390,"min((max(0.0, wagePool_net) + TU + SVC + Div_priv) / Peff, 1.0)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,390,"max(0.0, wagePool_net)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,391,"safe_div(cm, p.cm0, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,392,"max(0.0, (p.c_star - cm) / p.c_star)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,396,"safe_div(yy_elit, p.yy_elit0, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,405,"safe_div(SEC, p.SEC0, p.eps)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,406,"min(max(0.0, cm) / p.cb12, 1000.0)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+aux,406,"max(0.0, cm)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,522,s.Bg > 0.0,source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,532,s.C < 1.0,source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,536,s.C > 0.0,source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,542,p.rG * (p.Gmax - s.G) if s.G < 1.0 else 0.0,source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,543,p.dG * a['Lctrl'] / (1.0 + a['Teff']) if s.G > 0.0 else 0.0,source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,547,"max(0.0, a['Eneed'] - a['Enet'])",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,552,p.rT * (p.Tmax - s.T) if s.T < 1.0 else 0.0,source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,554,s.T > 0.0,source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,588,"max(0.0, s.A)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,589,"max(0.0, s.A_pop)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,590,"max(0.0, s.Bg)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,591,"max(0.0, s.H)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,592,"max(0.0, s.Q)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,593,"max(0.0, s.Fs)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,594,"max(0.0, s.L_arb)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,595,"max(0.0, s.L_sol)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,596,"max(p.eps, s.P)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,597,"max(0.0, s.Ph)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,598,"max(0.0, s.R)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,599,"max(0.0, s.T)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,600,"max(0.0, s.G)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+step,601,"max(0.0, s.C)",source inventory; unmeasured entries are EXTENDED_GUARD candidates only
+canonical adapter,24,"""        ResourceUse = min(ResourceUse_requested, s.R / p.dt)\n""",operative substitution takes precedence over legacy
+canonical adapter,28,"""        Pext_requested = Pext\n        Pext = min(Pext_requested, s.Ph / p.dt)\n        Efert = p.ro_fert * Eag""),",operative substitution takes precedence over legacy
+canonical adapter,66,"return min(p[""thetaU""] + p[""thta_inv""] for p in profiles.values())",operative substitution takes precedence over legacy

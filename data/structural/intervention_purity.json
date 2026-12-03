@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "draws": 3536,
+  "changed_statement": "Eg_requested = p.e0 * (KE ** p.phi) * qR",
+  "canonical": "ae11ee954d40dfc91b8b963d30cd18753de2bd5dc9cb37387e16b68f236818cd"
+}

@@ -1,0 +1,4 @@
+variant,arch,tau,policy_id,criterion,terminal_main,terminal_half,ever_main,ever_half,episodes_main,episodes_half,entry_main,entry_half,max_final_contrast_shift,terminal_duration_main,terminal_duration_half,near_endpoint,world_group_sign_changes,quarter_terminal,quarter_ever
+P0,CAND_MARKET_LIKE,100,p197,all4,False,False,False,False,0,0,,,0.0012775133156992,0.0,0.0,False,1,,
+P2,CAND_MARKET_LIKE,100,p169,all4,False,False,False,False,0,0,,,0.0019224502321861,0.0,0.0,False,1,,
+B1,CAND_MARKET_LIKE,100,p178,all4,False,False,False,False,0,0,,,0.0115855892803011,0.0,0.0,False,1,,

@@ -1,0 +1,275 @@
+[
+  {
+    "variant": "P0",
+    "arch": "CAND_MARKET_LIKE",
+    "tau": 100,
+    "pareto": 19,
+    "y50": [
+      4,
+      0
+    ],
+    "y100": [
+      0,
+      0
+    ],
+    "ever": [
+      7,
+      0
+    ],
+    "all4": [],
+    "events_match": true
+  },
+  {
+    "variant": "P0",
+    "arch": "CAND_MARKET_LIKE",
+    "tau": 400,
+    "pareto": 22,
+    "y50": [
+      6,
+      0
+    ],
+    "y100": [
+      8,
+      3
+    ],
+    "ever": [
+      9,
+      6
+    ],
+    "all4": [
+      "p052",
+      "p065",
+      "p078"
+    ],
+    "events_match": true
+  },
+  {
+    "variant": "P0",
+    "arch": "CAND_COORDINATED_LIKE",
+    "tau": 100,
+    "pareto": 13,
+    "y50": [
+      0,
+      0
+    ],
+    "y100": [
+      0,
+      0
+    ],
+    "ever": [
+      0,
+      0
+    ],
+    "all4": [],
+    "events_match": true
+  },
+  {
+    "variant": "P0",
+    "arch": "CAND_COORDINATED_LIKE",
+    "tau": 400,
+    "pareto": 31,
+    "y50": [
+      0,
+      0
+    ],
+    "y100": [
+      1,
+      0
+    ],
+    "ever": [
+      1,
+      0
+    ],
+    "all4": [],
+    "events_match": true
+  },
+  {
+    "variant": "P1",
+    "arch": "CAND_MARKET_LIKE",
+    "tau": 100,
+    "pareto": 33,
+    "y50": [
+      6,
+      0
+    ],
+    "y100": [
+      9,
+      3
+    ],
+    "ever": [
+      9,
+      4
+    ],
+    "all4": [
+      "p026",
+      "p039",
+      "p052"
+    ],
+    "events_match": true
+  },
+  {
+    "variant": "P1",
+    "arch": "CAND_MARKET_LIKE",
+    "tau": 400,
+    "pareto": 55,
+    "y50": [
+      8,
+      1
+    ],
+    "y100": [
+      13,
+      8
+    ],
+    "ever": [
+      13,
+      8
+    ],
+    "all4": [
+      "p013",
+      "p026",
+      "p039",
+      "p052",
+      "p065",
+      "p078",
+      "p091",
+      "p104"
+    ],
+    "events_match": true
+  },
+  {
+    "variant": "P1",
+    "arch": "CAND_COORDINATED_LIKE",
+    "tau": 100,
+    "pareto": 22,
+    "y50": [
+      0,
+      0
+    ],
+    "y100": [
+      0,
+      0
+    ],
+    "ever": [
+      0,
+      0
+    ],
+    "all4": [],
+    "events_match": true
+  },
+  {
+    "variant": "P1",
+    "arch": "CAND_COORDINATED_LIKE",
+    "tau": 400,
+    "pareto": 38,
+    "y50": [
+      0,
+      0
+    ],
+    "y100": [
+      1,
+      0
+    ],
+    "ever": [
+      1,
+      0
+    ],
+    "all4": [],
+    "events_match": true
+  },
+  {
+    "variant": "P2",
+    "arch": "CAND_MARKET_LIKE",
+    "tau": 100,
+    "pareto": 29,
+    "y50": [
+      6,
+      0
+    ],
+    "y100": [
+      10,
+      5
+    ],
+    "ever": [
+      10,
+      5
+    ],
+    "all4": [
+      "p013",
+      "p026",
+      "p039",
+      "p052",
+      "p065"
+    ],
+    "events_match": true
+  },
+  {
+    "variant": "P2",
+    "arch": "CAND_MARKET_LIKE",
+    "tau": 400,
+    "pareto": 50,
+    "y50": [
+      8,
+      1
+    ],
+    "y100": [
+      14,
+      9
+    ],
+    "ever": [
+      14,
+      9
+    ],
+    "all4": [
+      "p013",
+      "p026",
+      "p039",
+      "p052",
+      "p065",
+      "p078",
+      "p091",
+      "p104",
+      "p117"
+    ],
+    "events_match": true
+  },
+  {
+    "variant": "P2",
+    "arch": "CAND_COORDINATED_LIKE",
+    "tau": 100,
+    "pareto": 22,
+    "y50": [
+      0,
+      0
+    ],
+    "y100": [
+      0,
+      0
+    ],
+    "ever": [
+      0,
+      0
+    ],
+    "all4": [],
+    "events_match": true
+  },
+  {
+    "variant": "P2",
+    "arch": "CAND_COORDINATED_LIKE",
+    "tau": 400,
+    "pareto": 39,
+    "y50": [
+      0,
+      0
+    ],
+    "y100": [
+      1,
+      0
+    ],
+    "ever": [
+      1,
+      0
+    ],
+    "all4": [],
+    "events_match": true
+  }
+]

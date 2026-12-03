@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-16",
+  "git_head": "b1b5b62904048574805f1b6d214f2f5fc677a64b",
+  "sources": {
+    "research_exports/sdr_rev4_finalization/release/SDR_REV4_FINAL_EVIDENCE.zip": "bbe37141e9473f667d4ec3387b6a3a3d4ab7fe97eedf61947252971f0995ed17",
+    "research_exports/sdr_rev4_finalization/release/PROVENANCE.json": "e827311e7665b1c2714ff723e12d9cde6d29f064d4648deb096dbd625f338739",
+    "research_exports/sdr_rev4_finalization/release/REPRODUCE.md": "40d21df547358600dbf0f42650497ba91207ec31dc9aee4437260358fc84083a",
+    "research_exports/sdr_rev5_2_structural_validation/PROTOCOL.md": "b3cb71099762c61f2cbe5c1bbede1969637763b9b665269dc8f9471611cea140",
+    "research_exports/sdr_rev5_1_technical_closure/REV5_1_TECHNICAL_AUDIT.md": "7f24ae54dab2b6be7a1330d5e3adc7c52fd5d8d5f06cb02d885f2dd2c523fe94",
+    "research_exports/sdr_rev5_1_technical_closure/publication/MANUSCRIPT_SDR_FOCUSED_RU_REV5_1.md": "213829af3c14df8137557b6e38ac91bf4820d6d67797377b3a58cfedc7155c33",
+    "research_exports/sdr_rev5_1_technical_closure/publication/SUPPLEMENT_STRUCTURAL_TESTS_REV5_1.md": "6e674a19dfec421b615d4278fcf1ad0dcd455b408652d5c4201e5412bd6a9fa0",
+    "research_exports/sdr_rev4_1_temporal_stability/scripts/extract_temporal_series.py": "391059408c9bceaabdcfd62946d6ceb73334ed34cd6157637a67f60e9f337152",
+    "research_exports/sdr_rev4_1_diagnostics/validation/full_cases.csv": "29805f400ddb7c75ee3f566cd9bc528928b43c2fc3eb5398c9f4446f12d1c98d",
+    "research_exports/sdr_rev4_1_temporal_stability/validation/joint_episodes.csv": "047c9cfcb3e4398f935ed4525a03aaadcb57087119f2a47b4cd4e172a2fb3153",
+    "research_exports/sdr_rev4_1_temporal_stability/validation/full_grid_temporal_metrics.csv": "2f3c400de3e571feaac8dfdadd5ae3924a614d3ebd604a8c4eef3635dffae3ad",
+    "research_exports/sdr_rev4_1_temporal_stability/validation/h_half_stability.csv": "13112d41538b1fc3e5f662094b1f74e428142af20f0245282ecf86bd2399b8c5",
+    "research_exports/sdr_rev4_1_temporal_stability/validation/gate_A_checkpoints.json": "bd723afda3dd205b24d4bd00556fd338fee7c8c6c8e87ad7741d1d8cee02565f",
+    "research_exports/sdr_rev4_1_temporal_stability/validation/gate_A_parity.csv": "022212941867e0ef89448c70f042bdcb54761990a31e98ce603d7c1da1192f85",
+    "major_revision/evidence/v9_pf_robustness/run.py": "366a901ab67479cd9231078b1e6941da280b20c77c56011c10a2b7dc79afebef",
+    "major_revision/evidence/v9_pf_robustness/full.py": "1f9c93b11be1725aea31eb295929f8404c766b759dcf1ae61b602d915d10a345",
+    "major_revision/evidence/v9_pf_robustness/V9_PF_MANIFEST.json": "fc962e4f014fcf629edb2eb2cb58b82fb27725980cf27a53f04d12b2e24e38a7",
+    "major_revision/evidence/v9_pf_robustness/pre_freeze.json": "26fe86fb7c5abf562223bbf207132b68a415a531eafe9a512c7d4ae1be9a3252",
+    "major_revision/evidence/v9_pf_robustness/V9_PF_PARAMETER_REGISTER.csv": "560ab9d73bca9a78ec0729d7b28fbf757bdea34d268befc87014d202f3d78572",
+    "major_revision/evidence/v9_pf_robustness/P0_base.npz": "9af14cc908d665f838caf63ea9d44278cb7dd1fca0bd2aec7b85cf76216f4680",
+    "major_revision/evidence/v9_pf_robustness/P1_base.npz": "c0827463e75489ca030ca73829a495162cc9490d7a0e391d1668a6bad7947b0c",
+    "major_revision/evidence/v9_pf_robustness/P2_base.npz": "1e574a22c0ec119d3e2f605015b48acd4d511073ea5263b43502e37263372f0e"
+  },
+  "engine": "ae11ee954d40dfc91b8b963d30cd18753de2bd5dc9cb37387e16b68f236818cd",
+  "mr08": "65a34007b5127b9bd0969198087040856a22808d9f6a9b34e8fc0645e98979a1",
+  "h": 0.03125,
+  "half": 0.015625,
+  "quarter": 0.0078125,
+  "time": 100,
+  "r": 0,
+  "tau": [
+    100,
+    400
+  ],
+  "seed": 808,
+  "policies": 221,
+  "n_trajectories_per_variant": 3536,
+  "atol": 1e-09,
+  "rtol": 1e-12,
+  "events": "strict >0 on left-rule cumulative contrasts against own p000; event bounds are adjacent grid nodes",
+  "B1": "Remove only * qR from Eg_requested",
+  "B2": "Optional, not scheduled",
+  "stops": [
+    "BASELINE_PARITY_FAIL",
+    "INTERVENTION_PURITY_FAIL",
+    "NUMERICAL_BLOCKER"
+  ]
+}

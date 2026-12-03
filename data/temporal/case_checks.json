@@ -1,0 +1,75 @@
+{
+  "gate_A": "PASS",
+  "half_step": "PASS",
+  "half_step_meaning": "Complete integration and comparison; changes may occur",
+  "gate_C": "PASS",
+  "total_policy_metric_rows": 3520,
+  "full_trajectories_per_step": 3536,
+  "baseline_checkpoints": [
+    {
+      "arch": "CAND_MARKET_LIKE",
+      "tau": 100,
+      "y50": [
+        4,
+        0
+      ],
+      "y100": [
+        0,
+        0
+      ],
+      "all4_policy_ids": [],
+      "status": "PASS"
+    },
+    {
+      "arch": "CAND_MARKET_LIKE",
+      "tau": 400,
+      "y50": [
+        6,
+        0
+      ],
+      "y100": [
+        8,
+        3
+      ],
+      "all4_policy_ids": [
+        "p052",
+        "p065",
+        "p078"
+      ],
+      "status": "PASS"
+    },
+    {
+      "arch": "CAND_COORDINATED_LIKE",
+      "tau": 100,
+      "y50": [
+        0,
+        0
+      ],
+      "y100": [
+        0,
+        0
+      ],
+      "all4_policy_ids": [],
+      "status": "PASS"
+    },
+    {
+      "arch": "CAND_COORDINATED_LIKE",
+      "tau": 400,
+      "y50": [
+        0,
+        0
+      ],
+      "y100": [
+        1,
+        0
+      ],
+      "all4_policy_ids": [],
+      "status": "PASS"
+    }
+  ],
+  "endpoint_verdict": "CONFIRMED",
+  "classification_rows_half": 1760,
+  "intervals": 46,
+  "primary_inputs_unchanged": true,
+  "ephemeral_storage": "Full node arrays under work and reproducible from REV4 ZIP"
+}

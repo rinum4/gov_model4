@@ -1,0 +1,8 @@
+source_list_order,policy,theta_p,s_g,is_control,selection_rule
+1,p000,0.0,0.0,True,UNDOCUMENTED
+2,p052,0.1,0.0,False,UNDOCUMENTED
+3,p001,0.0,0.025,False,UNDOCUMENTED
+4,p065,0.125,0.0,False,UNDOCUMENTED
+5,p078,0.15,0.0,False,UNDOCUMENTED
+6,p195,0.375,0.0,False,UNDOCUMENTED
+7,p028,0.05,0.05,False,UNDOCUMENTED

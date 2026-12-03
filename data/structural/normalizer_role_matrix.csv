@@ -1,0 +1,6 @@
+parameter,value,role,path,decision
+cm0,0.268,score only,"_archive/python_versions/noocracy_regime_model_python55.py:391,411",POSTHOC_SAFE
+food_pc0,1.39,"score, risk, conflict, trust","_archive/python_versions/noocracy_regime_model_python55.py:337,403,411,534,560",NOT_ASSESSABLE_BY_POSTHOC_REWEIGHTING
+yy_elit0,3.72,score only; raw yyK feeds Ineq,"_archive/python_versions/noocracy_regime_model_python55.py:393-397,413",POSTHOC_SAFE
+SEC0,0.11,score only; distinct from SEC12,_archive/python_versions/noocracy_regime_model_python55.py:404-413,POSTHOC_SAFE
+SEC12,0.08,score and conflict decay,"_archive/python_versions/noocracy_regime_model_python55.py:404,413,537",NOT_ASSESSABLE_BY_POSTHOC_REWEIGHTING

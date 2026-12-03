@@ -1,0 +1,7 @@
+mechanism,identity,source,pathway
+cm,"min((max(0,W_net)+TU+SVC+Div_priv)/max(P,eps),1)",_archive/python_versions/noocracy_regime_model_python55.py:391–392; 406–411,"consumption, Gap, births, welfare"
+yyW,W_net/(PW+PA+eps),_archive/python_versions/noocracy_regime_model_python55.py:393–399,"Ineq uses yyK/(yyW+eps), then saturation"
+private share,"safe_div(A,A+A_pub,eps)",_archive/python_versions/noocracy_regime_model_python55.py:264–277; 364–368,public capital shifts split of gross rents and maintenance expenses
+net rent,Rent − TaxK − Div_priv − I_priv,_archive/python_versions/noocracy_regime_model_python55.py:371–390,private reinvestment reduces current disposables
+budget,TaxK+TaxW+Rent_pop minus gated current spending,_archive/python_versions/noocracy_regime_model_python55.py:518–528,public rent finances the common budget
+security,ws*SEC/(SEC+SEC12) − wsec*SEC/SEC0,_archive/python_versions/noocracy_regime_model_python55.py:404–413; 537,direct elite score and separate conflict feedback

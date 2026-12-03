@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "Fresh diagnostic extraction plus hash-verified external REV4 ZIP",
+  "external_release_sha256": "bbe37141e9473f667d4ec3387b6a3a3d4ab7fe97eedf61947252971f0995ed17",
+  "identical": {
+    "validation/gate_A_parity.csv": "022212941867e0ef89448c70f042bdcb54761990a31e98ce603d7c1da1192f85",
+    "validation/full_grid_temporal_metrics.csv": "2f3c400de3e571feaac8dfdadd5ae3924a614d3ebd604a8c4eef3635dffae3ad",
+    "validation/full_grid_checkpoint_summary.csv": "1a9755b1f71145448f718d52ab915bfe20c501afc7854a2ecbe1edd6aa13b0d0",
+    "validation/canonical_policy_episode_details.csv": "1bed446f152c0a25469517cd2c279355c82d1cb2eeccd7ba6efcbbf42d3a7695",
+    "validation/temporal_sign_transitions.csv": "7f708e11cb6c14a43d550e83556a9978662ea0011d07ca5cb3d29b827a93413f",
+    "validation/h_half_stability.csv": "13112d41538b1fc3e5f662094b1f74e428142af20f0245282ecf86bd2399b8c5",
+    "validation/joint_episodes.csv": "047c9cfcb3e4398f935ed4525a03aaadcb57087119f2a47b4cd4e172a2fb3153",
+    "validation/terminal_component_margins.csv": "0dd547e7aa2bf9a86d5eb4721d94a551f6738bd2b51a762a53e6d3e99ed52bdd",
+    "validation/market100_exit_score_components.csv": "b02d5814a40b2594ef8684bc4069ee062354c8f4a2d09c9b1328cc3bb0921f4c",
+    "validation/case_checks.json": "177ddd1eb72bc94e7ef6f2614f9075d15f7888c2a89ddce78b13a0c362164401",
+    "bot/representative_temporal_contrasts.csv": "489e2f5c43d74644df2fe6e02f739e192ffaf4dd1233848358f29a3949df5278",
+    "bot/representative_physical_trajectories.csv": "9b8e2b7f68d0af9c523202facd274fe4f36b1d09313109af3cd0a6db61a10651"
+  },
+  "integrations_per_step": 3536,
+  "commands": [
+    "python -B scripts/extract_temporal_series.py main",
+    "python -B scripts/verify_temporal_outputs.py gate",
+    "python -B scripts/test_episodes.py ",
+    "python -B scripts/extract_temporal_series.py half",
+    "python -B scripts/classify_joint_episodes.py ",
+    "python -B scripts/verify_temporal_outputs.py final",
+    "python -B scripts/build_reports.py "
+  ],
+  "environment_installation": "NOT_RUN",
+  "patch_check": "PASS via git apply --check on author-independent copy"
+}

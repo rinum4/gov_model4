@@ -1,0 +1,8 @@
+mechanism,identity,source,pathway,verification
+cm,"min((max(0,W_net)+TU+SVC+Div_priv)/max(P,eps),1)","_archive/python_versions/noocracy_regime_model_python55.py:274,374,390–391,406–411","consumption, Gap, births, welfare",ACCOUNTING_IDENTITY_ONLY; archived index component integrals available
+yyW,W_net/(PW+PA+eps),"_archive/python_versions/noocracy_regime_model_python55.py:393–405,534,558–565","yyK/(yyW+eps) -> Ineq_eff -> Lctrl, conflict and trust; CollapseRisk uses food norm, G and C, not Ineq directly",ACCOUNTING_IDENTITY_ONLY
+private share,"safe_div(A,A+A_pub,eps)",_archive/python_versions/noocracy_regime_model_python55.py:264–277; 364–368,public capital shifts split of gross rents and maintenance expenses,ACCOUNTING_IDENTITY_ONLY
+net rent,Rent − TaxK − Div_priv − I_priv,_archive/python_versions/noocracy_regime_model_python55.py:371–390,private reinvestment reduces current disposables,ACCOUNTING_IDENTITY_ONLY
+budget,TaxK+TaxW+Rent_pop minus gated current spending,_archive/python_versions/noocracy_regime_model_python55.py:518–528,public rent finances the common budget,ACCOUNTING_IDENTITY_ONLY
+security,ws*SEC/(SEC+SEC12) − wsec*SEC/SEC0,_archive/python_versions/noocracy_regime_model_python55.py:404–413; 537,direct elite score and separate conflict feedback,ACCOUNTING_IDENTITY_ONLY
+public capital,"A_tot=A+A_pop; Rent_pop=max(0,alpha*Y*(1-kA_priv)-Cost_maint_pop); TU,SVC,SEC=shares*max(Bg,0)","_archive/python_versions/noocracy_regime_model_python55.py:276,364–379,522–528",A_pop feeds production channels and the public rent base; public revenues and gated spending change Bg,ACCOUNTING_IDENTITY_ONLY

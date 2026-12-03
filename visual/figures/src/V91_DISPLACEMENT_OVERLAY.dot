@@ -1,0 +1,28 @@
+digraph diagram {
+graph [rankdir=TB,splines=polyline, nodesep=.32, ranksep=.55, pad=.22, bgcolor=white, fontname="DejaVu Sans", fontsize=13, labelloc=t, label="Вычислительный механизм энергетического замещения V9.1"];
+node [shape=box, style="rounded,filled", fillcolor="#f3f7fa", color="#678194", fontname="DejaVu Sans",fontsize=10, margin=".14,.10"];
+edge [color="#3b5265", fontcolor="#172d40",fontname="DejaVu Sans", fontsize=10, arrowsize=.70];
+req [label="Исходная валовая заявка"];
+cap [label="Валовая добыча до замещения\nминимум: заявка или остаток / (шаг × коэффициент)"];
+eta [label="Коэффициент чистой отдачи\n1 − 1 / η"];
+ref [label="Чистый ископаемый поток\nдо замещения"];
+ren [label="Внешняя чистая энергия\n0,4 × опорная добыча × (1 − exp(−t/35))"];
+sub [label="Вытесненный чистый поток\nминимум внешнего и ископаемого"];
+eg [label="Фактическая валовая добыча\nисходная − (вытеснение ÷ чистая отдача)\nс нижним пределом 0"];
+use [label="Изъятие ископаемого запаса"];
+net [label="Суммарная чистая энергия\nчистая ископаемая + внешняя"];
+avail [label="Доступная энергия\nостаток после издержек эксплуатации"];
+req -> cap [label=""];
+cap -> ref [label=""];
+eta -> ref [label=""];
+ref -> sub [label=""];
+ren -> sub [label=""];
+sub -> eg [label=""];
+cap -> eg [label=""];
+eg -> use [label=""];
+eg -> net [label=""];
+eta -> net [label=""];
+ren -> net [label=""];
+net -> avail [label=""];
+caption [shape=plaintext,fontsize=9,label="Внешний поток не финансируется модельным бюджетом.\nВсе условия ветвей даны в реестре связей."];
+}

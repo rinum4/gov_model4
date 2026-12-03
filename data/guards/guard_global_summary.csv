@@ -1,0 +1,15 @@
+guard,active_nodes,observations,active_node_fraction
+cm_cap,0,45260800,0.0
+m_min,0,45260800,0.0
+m_max,41651466,45260800,0.9202547458286199
+Bg_gate_closed,0,45260800,0.0
+population_denominator_floor,0,45260800,0.0
+resource_cap,238649,45260800,0.005272752580599547
+phosphorus_cap,0,45260800,0.0
+conflict_boundary,0,45260800,0.0
+trust_boundary,0,45260800,0.0
+governability_boundary,0,45260800,0.0
+eta_floor,258400,45260800,0.005709134615384615
+energy_available_zero,263647,45260800,0.0058250627474547515
+private_residual_floor,276365,45260800,0.006106056455033937
+rent_share_denominator_floor,0,45260800,0.0

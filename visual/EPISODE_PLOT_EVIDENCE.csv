@@ -1,0 +1,31 @@
+variant,arch,tau,policy_id,criterion,h,first_positive_node,end_or_horizon,grid_duration,intervals,terminal,right_endpoint_kind
+P0,CAND_MARKET_LIKE,400,p078,all4 cumulative,0.03125,96.28125,100.0,3.71875,119,True,horizon
+P0,CAND_MARKET_LIKE,400,p065,all4 cumulative,0.03125,81.09375,100.0,18.90625,605,True,horizon
+P0,CAND_MARKET_LIKE,400,p052,all4 cumulative,0.03125,70.75,100.0,29.25,936,True,horizon
+P0,CAND_MARKET_LIKE,400,p039,all4 cumulative,0.03125,63.09375,91.125,28.03125,897,False,first nonpositive node
+P0,CAND_MARKET_LIKE,400,p026,all4 cumulative,0.03125,57.0625,76.0625,19.0,608,False,first nonpositive node
+P0,CAND_MARKET_LIKE,400,p013,all4 cumulative,0.03125,52.1875,63.625,11.4375,366,False,first nonpositive node
+P1,CAND_MARKET_LIKE,400,p104,all4 cumulative,0.03125,92.4375,100.0,7.5625,242,True,horizon
+P1,CAND_MARKET_LIKE,400,p091,all4 cumulative,0.03125,81.59375,100.0,18.40625,589,True,horizon
+P1,CAND_MARKET_LIKE,400,p078,all4 cumulative,0.03125,73.21875,100.0,26.78125,857,True,horizon
+P1,CAND_MARKET_LIKE,400,p065,all4 cumulative,0.03125,66.4375,100.0,33.5625,1074,True,horizon
+P1,CAND_MARKET_LIKE,400,p052,all4 cumulative,0.03125,60.84375,100.0,39.15625,1253,True,horizon
+P1,CAND_MARKET_LIKE,400,p039,all4 cumulative,0.03125,56.125,100.0,43.875,1404,True,horizon
+P1,CAND_MARKET_LIKE,400,p026,all4 cumulative,0.03125,52.0625,100.0,47.9375,1534,True,horizon
+P1,CAND_MARKET_LIKE,400,p013,all4 cumulative,0.03125,48.5625,100.0,51.4375,1646,True,horizon
+P2,CAND_MARKET_LIKE,400,p117,all4 cumulative,0.03125,94.78125,100.0,5.21875,167,True,horizon
+P2,CAND_MARKET_LIKE,400,p104,all4 cumulative,0.03125,83.96875,100.0,16.03125,513,True,horizon
+P2,CAND_MARKET_LIKE,400,p091,all4 cumulative,0.03125,75.59375,100.0,24.40625,781,True,horizon
+P2,CAND_MARKET_LIKE,400,p078,all4 cumulative,0.03125,68.78125,100.0,31.21875,999,True,horizon
+P2,CAND_MARKET_LIKE,400,p065,all4 cumulative,0.03125,63.09375,100.0,36.90625,1181,True,horizon
+P2,CAND_MARKET_LIKE,400,p052,all4 cumulative,0.03125,58.28125,100.0,41.71875,1335,True,horizon
+P2,CAND_MARKET_LIKE,400,p039,all4 cumulative,0.03125,54.09375,100.0,45.90625,1469,True,horizon
+P2,CAND_MARKET_LIKE,400,p026,all4 cumulative,0.03125,50.5,100.0,49.5,1584,True,horizon
+P2,CAND_MARKET_LIKE,400,p013,all4 cumulative,0.03125,47.3125,100.0,52.6875,1686,True,horizon
+B1,CAND_MARKET_LIKE,400,p091,all4 cumulative,0.03125,99.71875,100.0,0.28125,9,True,horizon
+B1,CAND_MARKET_LIKE,400,p078,all4 cumulative,0.03125,84.65625,100.0,15.34375,491,True,horizon
+B1,CAND_MARKET_LIKE,400,p065,all4 cumulative,0.03125,74.125,100.0,25.875,828,True,horizon
+B1,CAND_MARKET_LIKE,400,p052,all4 cumulative,0.03125,66.125,100.0,33.875,1084,True,horizon
+B1,CAND_MARKET_LIKE,400,p039,all4 cumulative,0.03125,59.78125,100.0,40.21875,1287,True,horizon
+B1,CAND_MARKET_LIKE,400,p026,all4 cumulative,0.03125,54.59375,84.8125,30.21875,967,False,first nonpositive node
+B1,CAND_MARKET_LIKE,400,p013,all4 cumulative,0.03125,50.28125,67.84375,17.5625,562,False,first nonpositive node
